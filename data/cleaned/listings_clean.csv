@@ -1,0 +1,1271 @@
+city,neighbourhood,price_eur,size_sqm,rooms,floor,furnished,balcony,parking,elevator,near_university,air_conditioning,energy_class,heating,price_per_sqm,source
+Parma,Montanara,689,72,3,4,1,1,0,0,1,0,A2,District heating,9.57,synthetic_omi2024
+Parma,Centro Storico,1059,69,3,4,1,1,0,1,1,0,E,District heating,15.35,synthetic_omi2024
+Parma,Oltretorrente,688,51,2,1,1,0,1,0,1,0,C,Centralised,13.49,synthetic_omi2024
+Parma,Oltretorrente,633,41,1,1,0,1,0,0,1,0,B,Autonomous (gas),15.44,synthetic_omi2024
+Parma,Vigatto,358,39,2,1,0,1,0,0,0,0,F,Electric,9.18,synthetic_omi2024
+Parma,Oltretorrente,379,18,1,3,1,0,0,0,1,0,F,District heating,21.06,synthetic_omi2024
+Parma,Università / Campus,561,50,2,3,0,1,0,1,1,1,G,Autonomous (gas),11.22,synthetic_omi2024
+Parma,Montanara,542,82,3,2,0,1,0,0,0,0,D,Heat pump,6.61,synthetic_omi2024
+Parma,Golese,484,61,2,0,1,1,0,1,0,1,G,Heat pump,7.93,synthetic_omi2024
+Parma,Oltretorrente,896,70,2,3,1,0,0,1,1,1,E,Electric,12.8,synthetic_omi2024
+Parma,Università / Campus,609,32,1,7,1,0,0,1,1,0,D,Autonomous (gas),19.03,synthetic_omi2024
+Parma,Barriera Bixio,486,81,2,1,1,1,0,0,0,0,D,District heating,6.0,synthetic_omi2024
+Parma,San Leonardo,436,51,2,1,0,1,0,0,0,0,B,Heat pump,8.55,synthetic_omi2024
+Parma,Centro Storico,992,64,3,4,1,0,0,0,1,1,D,Centralised,15.5,synthetic_omi2024
+Parma,San Leonardo,445,43,1,5,0,0,0,1,1,0,A1,Electric,10.35,synthetic_omi2024
+Parma,San Pancrazio,688,86,3,2,1,1,0,0,0,0,B,Centralised,8.0,synthetic_omi2024
+Parma,San Pancrazio,667,79,3,6,1,0,1,0,0,0,A1,District heating,8.44,synthetic_omi2024
+Parma,Cortile San Martino,527,60,3,3,1,0,0,0,0,0,E,Heat pump,8.78,synthetic_omi2024
+Parma,Cittadella,721,61,3,3,1,0,0,1,0,1,A4,Electric,11.82,synthetic_omi2024
+Parma,Oltretorrente,797,60,2,3,1,1,0,1,1,0,F,Autonomous (gas),13.28,synthetic_omi2024
+Parma,San Leonardo,527,57,2,2,1,0,0,0,0,0,B,District heating,9.25,synthetic_omi2024
+Parma,Golese,546,78,3,1,1,1,0,0,0,0,E,Autonomous (gas),7.0,synthetic_omi2024
+Parma,Centro Storico,1221,82,3,5,0,0,1,1,1,0,A1,Centralised,14.89,synthetic_omi2024
+Parma,Università / Campus,938,65,2,1,1,0,0,0,1,0,A3,Electric,14.43,synthetic_omi2024
+Parma,Golese,369,53,1,5,0,0,1,1,0,1,C,Autonomous (gas),6.96,synthetic_omi2024
+Parma,Oltretorrente,739,69,2,2,1,1,0,0,1,0,E,Electric,10.71,synthetic_omi2024
+Parma,Montanara,591,58,2,3,1,1,1,0,0,1,C,Autonomous (gas),10.19,synthetic_omi2024
+Parma,Pablo,521,92,3,2,0,1,0,1,0,1,D,Centralised,5.66,synthetic_omi2024
+Parma,Cittadella,722,63,3,0,1,0,1,1,0,0,D,Heat pump,11.46,synthetic_omi2024
+Parma,Cortile San Martino,443,56,2,2,0,1,0,0,0,0,C,Autonomous (gas),7.91,synthetic_omi2024
+Parma,Centro Storico,912,87,3,1,0,0,1,0,1,0,A1,Heat pump,10.48,synthetic_omi2024
+Parma,San Pancrazio,709,92,4,3,1,1,0,0,0,0,G,Electric,7.71,synthetic_omi2024
+Parma,Centro Storico,790,40,1,0,0,1,0,0,1,1,A2,Autonomous (gas),19.75,synthetic_omi2024
+Parma,Barriera Bixio,565,81,3,1,1,1,0,0,0,0,D,Heat pump,6.98,synthetic_omi2024
+Parma,San Pancrazio,562,38,2,4,1,1,1,1,0,0,D,Heat pump,14.79,synthetic_omi2024
+Parma,Oltretorrente,632,58,2,1,1,0,0,1,1,0,E,Centralised,10.9,synthetic_omi2024
+Parma,Pablo,810,79,2,5,1,1,1,1,0,0,E,Autonomous (gas),10.25,synthetic_omi2024
+Parma,San Pancrazio,796,117,4,6,1,1,0,0,0,0,D,Centralised,6.8,synthetic_omi2024
+Parma,San Pancrazio,664,67,3,2,1,0,1,0,0,1,F,District heating,9.91,synthetic_omi2024
+Parma,Golese,404,42,2,0,0,1,0,1,0,0,F,Centralised,9.62,synthetic_omi2024
+Parma,Oltretorrente,678,68,2,0,0,1,0,0,1,1,E,District heating,9.97,synthetic_omi2024
+Parma,Università / Campus,543,35,2,1,0,0,1,0,1,0,G,Electric,15.51,synthetic_omi2024
+Parma,Università / Campus,802,40,2,2,1,0,1,0,1,0,A3,Electric,20.05,synthetic_omi2024
+Parma,Cittadella,922,89,3,3,1,0,0,1,0,0,B,District heating,10.36,synthetic_omi2024
+Parma,Centro Storico,776,56,2,1,0,0,0,0,1,0,C,Autonomous (gas),13.86,synthetic_omi2024
+Parma,Cortile San Martino,466,56,2,3,0,0,1,0,0,0,E,Heat pump,8.32,synthetic_omi2024
+Parma,Cittadella,552,56,3,1,1,1,0,0,0,0,D,Heat pump,9.86,synthetic_omi2024
+Parma,Cittadella,771,83,3,1,1,1,0,0,0,0,C,Centralised,9.29,synthetic_omi2024
+Parma,San Leonardo,470,57,2,0,0,0,0,1,0,0,D,Autonomous (gas),8.25,synthetic_omi2024
+Parma,Golese,666,78,3,2,0,1,1,1,0,1,D,Autonomous (gas),8.54,synthetic_omi2024
+Parma,San Leonardo,552,52,2,1,1,0,0,0,0,1,E,Autonomous (gas),10.62,synthetic_omi2024
+Parma,Barriera Bixio,549,64,3,0,0,0,0,0,0,0,A1,Centralised,8.58,synthetic_omi2024
+Parma,Golese,486,63,2,5,0,0,0,0,0,0,E,Electric,7.71,synthetic_omi2024
+Parma,Cittadella,804,85,3,1,1,1,0,0,0,0,F,Heat pump,9.46,synthetic_omi2024
+Parma,Barriera Bixio,623,73,3,5,0,1,1,1,0,1,C,Electric,8.53,synthetic_omi2024
+Parma,Centro Storico,1167,81,3,3,1,1,1,1,1,0,C,District heating,14.41,synthetic_omi2024
+Parma,Cittadella,620,82,3,6,1,0,0,0,0,0,E,District heating,7.56,synthetic_omi2024
+Parma,San Leonardo,333,28,1,0,1,1,0,0,0,0,E,Electric,11.89,synthetic_omi2024
+Parma,San Pancrazio,668,112,3,1,1,0,0,0,0,0,E,District heating,5.96,synthetic_omi2024
+Parma,San Pancrazio,571,63,2,3,1,0,0,0,0,1,C,District heating,9.06,synthetic_omi2024
+Parma,Oltretorrente,926,46,2,3,1,1,0,1,1,0,B,District heating,20.13,synthetic_omi2024
+Parma,Università / Campus,1158,102,4,7,1,1,0,0,1,0,D,Autonomous (gas),11.35,synthetic_omi2024
+Parma,Barriera Bixio,311,18,1,4,1,1,1,1,0,0,D,Centralised,17.28,synthetic_omi2024
+Parma,San Leonardo,460,25,1,1,1,0,0,0,0,0,A1,Heat pump,18.4,synthetic_omi2024
+Parma,Centro Storico,828,51,2,3,1,1,0,0,1,0,E,Autonomous (gas),16.24,synthetic_omi2024
+Parma,Pablo,713,89,3,3,1,0,0,0,0,0,E,Electric,8.01,synthetic_omi2024
+Parma,Barriera Bixio,324,28,1,2,1,1,0,1,0,0,F,Autonomous (gas),11.57,synthetic_omi2024
+Parma,Cittadella,706,103,4,2,0,0,1,1,0,0,D,Electric,6.85,synthetic_omi2024
+Parma,Golese,571,56,2,2,1,1,0,1,0,0,F,Autonomous (gas),10.2,synthetic_omi2024
+Parma,Università / Campus,871,91,3,3,1,0,0,0,1,0,D,Heat pump,9.57,synthetic_omi2024
+Parma,Oltretorrente,894,87,3,3,1,0,0,0,1,0,B,Autonomous (gas),10.28,synthetic_omi2024
+Parma,San Leonardo,605,63,3,3,1,1,0,1,0,0,E,District heating,9.6,synthetic_omi2024
+Parma,Golese,748,96,3,2,1,0,0,0,1,0,D,District heating,7.79,synthetic_omi2024
+Parma,Cortile San Martino,582,63,2,6,1,0,0,1,0,0,C,Electric,9.24,synthetic_omi2024
+Parma,Cortile San Martino,619,68,2,0,1,0,1,0,0,0,D,Autonomous (gas),9.1,synthetic_omi2024
+Parma,Golese,594,51,2,4,1,1,0,1,0,1,A3,Heat pump,11.65,synthetic_omi2024
+Parma,Vigatto,614,81,3,4,0,0,0,1,0,0,C,Centralised,7.58,synthetic_omi2024
+Parma,Cortile San Martino,559,81,3,5,0,1,1,1,0,0,E,Centralised,6.9,synthetic_omi2024
+Parma,Oltretorrente,729,61,2,2,1,1,0,1,1,0,D,Electric,11.95,synthetic_omi2024
+Parma,Oltretorrente,879,87,4,4,1,0,0,0,1,0,C,Electric,10.1,synthetic_omi2024
+Parma,Centro Storico,1002,90,3,2,0,1,0,0,1,1,A2,Centralised,11.13,synthetic_omi2024
+Parma,Oltretorrente,938,80,3,7,1,1,0,1,1,0,B,Heat pump,11.72,synthetic_omi2024
+Parma,Vigatto,385,64,3,3,0,0,0,1,0,0,G,District heating,6.02,synthetic_omi2024
+Parma,Centro Storico,807,52,2,4,1,1,1,1,1,1,E,Electric,15.52,synthetic_omi2024
+Parma,Barriera Bixio,507,75,3,0,1,1,0,0,0,0,D,District heating,6.76,synthetic_omi2024
+Parma,Cittadella,694,61,1,6,0,0,0,1,0,1,E,Electric,11.38,synthetic_omi2024
+Parma,Pablo,465,43,1,1,0,0,0,0,1,1,D,District heating,10.81,synthetic_omi2024
+Parma,San Pancrazio,765,91,3,5,1,0,0,1,0,0,C,Autonomous (gas),8.41,synthetic_omi2024
+Parma,San Pancrazio,512,51,2,0,0,1,0,0,0,0,C,Heat pump,10.04,synthetic_omi2024
+Parma,Università / Campus,731,51,2,0,1,0,0,0,1,1,F,District heating,14.33,synthetic_omi2024
+Parma,Cittadella,652,68,3,2,1,0,0,0,0,1,D,Heat pump,9.59,synthetic_omi2024
+Parma,Cittadella,667,61,2,1,1,0,0,1,0,1,D,Electric,10.93,synthetic_omi2024
+Parma,Cittadella,632,69,2,4,0,1,0,1,0,1,G,Heat pump,9.16,synthetic_omi2024
+Parma,San Leonardo,482,63,2,5,0,0,1,1,0,0,F,Electric,7.65,synthetic_omi2024
+Parma,Barriera Bixio,582,66,2,0,1,0,0,1,0,0,B,Autonomous (gas),8.82,synthetic_omi2024
+Parma,Università / Campus,906,63,3,4,1,0,0,1,1,1,D,Heat pump,14.38,synthetic_omi2024
+Parma,Università / Campus,973,109,4,3,0,1,0,0,1,0,B,District heating,8.93,synthetic_omi2024
+Parma,Oltretorrente,860,83,2,1,0,1,0,0,1,0,C,Centralised,10.36,synthetic_omi2024
+Parma,San Leonardo,262,18,1,3,1,0,0,0,1,0,D,District heating,14.56,synthetic_omi2024
+Parma,Centro Storico,1081,69,3,1,1,0,0,1,1,0,B,Electric,15.67,synthetic_omi2024
+Parma,Vigatto,379,32,2,6,0,0,0,1,0,0,E,District heating,11.84,synthetic_omi2024
+Parma,San Pancrazio,515,55,2,2,1,0,0,0,1,0,C,Autonomous (gas),9.36,synthetic_omi2024
+Parma,Barriera Bixio,633,59,3,2,1,1,1,1,0,0,A3,Heat pump,10.73,synthetic_omi2024
+Parma,Cittadella,655,60,2,7,1,0,0,1,0,1,F,Electric,10.92,synthetic_omi2024
+Parma,Vigatto,593,62,2,4,1,1,0,1,0,0,F,District heating,9.56,synthetic_omi2024
+Parma,San Pancrazio,428,26,1,3,1,1,0,1,0,0,C,Heat pump,16.46,synthetic_omi2024
+Parma,San Leonardo,378,28,2,1,0,0,1,0,0,0,C,Heat pump,13.5,synthetic_omi2024
+Parma,Centro Storico,1148,107,4,5,0,1,1,0,1,0,G,Electric,10.73,synthetic_omi2024
+Parma,Barriera Bixio,623,107,5,5,0,0,1,0,0,1,B,Heat pump,5.82,synthetic_omi2024
+Parma,Vigatto,551,56,3,1,0,0,0,0,0,0,C,District heating,9.84,synthetic_omi2024
+Parma,Centro Storico,1250,85,2,2,1,1,0,1,1,0,B,Electric,14.71,synthetic_omi2024
+Parma,San Pancrazio,418,58,2,4,1,1,1,0,0,0,G,Heat pump,7.21,synthetic_omi2024
+Parma,Barriera Bixio,659,97,3,5,1,0,1,0,0,0,E,District heating,6.79,synthetic_omi2024
+Parma,Cortile San Martino,536,79,3,7,1,0,1,1,0,0,E,Heat pump,6.78,synthetic_omi2024
+Parma,Pablo,289,18,1,3,0,1,1,1,0,0,D,Electric,16.06,synthetic_omi2024
+Parma,Oltretorrente,856,60,2,2,1,0,0,1,1,0,A1,Autonomous (gas),14.27,synthetic_omi2024
+Parma,Università / Campus,749,60,3,3,1,1,0,1,1,0,E,Electric,12.48,synthetic_omi2024
+Parma,Cittadella,513,51,1,0,1,1,1,0,0,0,G,Autonomous (gas),10.06,synthetic_omi2024
+Parma,Vigatto,552,59,2,1,1,1,0,0,0,0,F,Heat pump,9.36,synthetic_omi2024
+Parma,Centro Storico,516,18,1,4,1,0,0,0,1,1,B,Electric,28.67,synthetic_omi2024
+Parma,Cortile San Martino,581,46,2,5,1,0,0,1,1,0,D,Electric,12.63,synthetic_omi2024
+Parma,Oltretorrente,633,48,1,1,0,1,1,0,1,1,F,Centralised,13.19,synthetic_omi2024
+Parma,Cortile San Martino,414,55,1,3,0,1,0,1,0,0,E,Electric,7.53,synthetic_omi2024
+Parma,Università / Campus,417,18,1,6,1,1,0,1,1,0,D,Heat pump,23.17,synthetic_omi2024
+Parma,San Leonardo,1122,129,5,1,1,0,1,0,1,0,D,District heating,8.7,synthetic_omi2024
+Parma,Montanara,282,18,1,2,0,0,0,1,1,0,C,Autonomous (gas),15.67,synthetic_omi2024
+Parma,Università / Campus,739,47,1,1,1,1,0,0,1,0,C,Electric,15.72,synthetic_omi2024
+Parma,Pablo,652,82,3,2,1,1,0,0,0,0,E,Centralised,7.95,synthetic_omi2024
+Parma,Cittadella,618,63,2,3,1,0,0,0,0,0,C,Heat pump,9.81,synthetic_omi2024
+Parma,Cittadella,682,96,3,2,0,1,0,1,0,1,E,Centralised,7.1,synthetic_omi2024
+Parma,Pablo,659,82,4,2,1,1,1,0,0,0,E,Autonomous (gas),8.04,synthetic_omi2024
+Parma,Cortile San Martino,625,64,2,1,1,0,1,0,0,1,A2,Electric,9.77,synthetic_omi2024
+Parma,Cittadella,490,47,1,1,1,0,0,0,0,0,D,Electric,10.43,synthetic_omi2024
+Parma,Centro Storico,848,50,1,7,0,0,1,1,1,0,C,Heat pump,16.96,synthetic_omi2024
+Parma,Università / Campus,750,56,2,7,1,1,0,1,1,0,G,Autonomous (gas),13.39,synthetic_omi2024
+Parma,Barriera Bixio,508,68,2,3,1,1,0,0,0,0,D,Autonomous (gas),7.47,synthetic_omi2024
+Parma,San Pancrazio,630,64,3,3,0,1,1,1,0,0,D,District heating,9.84,synthetic_omi2024
+Parma,Università / Campus,551,45,1,2,0,1,0,1,1,0,D,Heat pump,12.24,synthetic_omi2024
+Parma,Centro Storico,572,26,1,1,1,0,1,1,1,1,A1,Heat pump,22.0,synthetic_omi2024
+Parma,Università / Campus,992,79,2,2,1,0,0,1,1,0,B,Electric,12.56,synthetic_omi2024
+Parma,Golese,429,47,2,2,1,0,1,1,0,0,F,Electric,9.13,synthetic_omi2024
+Parma,Cittadella,633,78,3,3,0,1,0,0,0,1,G,District heating,8.12,synthetic_omi2024
+Parma,Golese,314,18,1,2,1,0,1,0,0,0,C,Heat pump,17.44,synthetic_omi2024
+Parma,Barriera Bixio,577,63,2,5,0,1,0,1,0,1,E,Heat pump,9.16,synthetic_omi2024
+Parma,Vigatto,590,69,2,1,0,1,1,1,0,0,E,Autonomous (gas),8.55,synthetic_omi2024
+Parma,Oltretorrente,596,54,2,3,0,0,0,0,1,0,F,Electric,11.04,synthetic_omi2024
+Parma,Montanara,617,81,3,2,1,0,0,0,0,0,D,Heat pump,7.62,synthetic_omi2024
+Parma,Pablo,516,90,3,2,1,0,1,0,0,0,D,Autonomous (gas),5.73,synthetic_omi2024
+Parma,Montanara,518,62,3,1,1,0,0,0,0,0,E,Centralised,8.35,synthetic_omi2024
+Parma,Università / Campus,1079,80,3,3,1,1,1,1,1,0,C,Autonomous (gas),13.49,synthetic_omi2024
+Parma,San Leonardo,461,29,1,1,1,1,0,0,0,1,C,Heat pump,15.9,synthetic_omi2024
+Parma,Cittadella,746,89,4,4,0,1,0,1,0,0,D,District heating,8.38,synthetic_omi2024
+Parma,Università / Campus,697,51,1,1,0,0,0,0,1,0,D,Centralised,13.67,synthetic_omi2024
+Parma,San Pancrazio,640,70,2,5,0,0,1,0,0,1,D,Heat pump,9.14,synthetic_omi2024
+Parma,Golese,455,56,2,4,0,0,0,1,0,0,C,Heat pump,8.12,synthetic_omi2024
+Parma,Centro Storico,745,49,2,3,1,0,0,0,1,1,G,Centralised,15.2,synthetic_omi2024
+Parma,Centro Storico,799,71,3,1,0,1,0,0,1,0,A3,Heat pump,11.25,synthetic_omi2024
+Parma,San Pancrazio,554,50,2,2,1,1,1,0,0,0,F,District heating,11.08,synthetic_omi2024
+Parma,Centro Storico,890,76,3,1,1,0,0,0,1,0,E,Centralised,11.71,synthetic_omi2024
+Parma,Pablo,618,120,4,5,0,0,0,1,0,0,G,District heating,5.15,synthetic_omi2024
+Parma,Barriera Bixio,579,64,3,4,1,1,1,1,0,0,F,Autonomous (gas),9.05,synthetic_omi2024
+Parma,Montanara,522,71,3,3,1,1,0,0,0,0,E,Heat pump,7.35,synthetic_omi2024
+Parma,Cittadella,644,97,3,6,0,1,0,0,0,0,G,District heating,6.64,synthetic_omi2024
+Parma,Centro Storico,949,79,4,2,1,1,0,0,1,1,G,Heat pump,12.01,synthetic_omi2024
+Parma,Golese,611,58,2,5,1,0,0,1,0,0,C,Autonomous (gas),10.53,synthetic_omi2024
+Parma,San Pancrazio,346,18,1,2,1,1,0,0,1,0,E,Centralised,19.22,synthetic_omi2024
+Parma,Università / Campus,620,54,3,1,1,1,0,0,1,1,F,Electric,11.48,synthetic_omi2024
+Parma,Pablo,493,58,2,2,1,0,1,1,0,0,D,Centralised,8.5,synthetic_omi2024
+Parma,Montanara,494,56,2,3,0,1,0,1,1,0,D,District heating,8.82,synthetic_omi2024
+Parma,San Pancrazio,814,73,2,7,1,1,0,1,1,1,B,Autonomous (gas),11.15,synthetic_omi2024
+Parma,Barriera Bixio,628,118,4,0,1,1,0,0,0,1,E,District heating,5.32,synthetic_omi2024
+Parma,Cortile San Martino,678,76,3,1,1,1,0,0,0,1,B,Centralised,8.92,synthetic_omi2024
+Parma,San Pancrazio,712,61,2,3,1,1,0,1,0,1,D,Heat pump,11.67,synthetic_omi2024
+Parma,Università / Campus,295,18,1,3,0,0,0,1,1,0,F,District heating,16.39,synthetic_omi2024
+Parma,San Pancrazio,432,54,2,5,0,0,0,0,0,0,E,District heating,8.0,synthetic_omi2024
+Parma,Centro Storico,797,73,3,2,1,0,0,1,1,1,E,Heat pump,10.92,synthetic_omi2024
+Parma,Cittadella,669,82,3,0,1,1,0,0,0,0,D,District heating,8.16,synthetic_omi2024
+Parma,Università / Campus,573,45,2,1,0,0,1,0,1,0,E,Centralised,12.73,synthetic_omi2024
+Parma,Cortile San Martino,482,35,2,0,1,0,1,1,0,0,C,District heating,13.77,synthetic_omi2024
+Parma,Cortile San Martino,564,41,2,2,1,1,0,0,1,1,A1,Heat pump,13.76,synthetic_omi2024
+Parma,Cittadella,415,38,2,1,1,1,0,0,0,0,D,Heat pump,10.92,synthetic_omi2024
+Parma,Barriera Bixio,645,100,3,2,1,0,0,0,0,1,A1,Autonomous (gas),6.45,synthetic_omi2024
+Parma,San Leonardo,460,27,1,3,1,1,0,0,0,0,C,Autonomous (gas),17.04,synthetic_omi2024
+Parma,Pablo,315,18,1,6,1,1,0,0,0,1,C,Centralised,17.5,synthetic_omi2024
+Parma,Centro Storico,976,50,2,5,1,1,0,1,1,0,C,Electric,19.52,synthetic_omi2024
+Parma,Centro Storico,864,61,2,0,0,1,0,0,1,0,C,District heating,14.16,synthetic_omi2024
+Parma,Golese,435,68,2,3,0,0,0,0,1,0,F,Electric,6.4,synthetic_omi2024
+Parma,Montanara,560,52,1,1,0,1,0,1,0,1,A1,Centralised,10.77,synthetic_omi2024
+Parma,Oltretorrente,905,66,2,1,0,1,0,0,1,0,A2,Centralised,13.71,synthetic_omi2024
+Parma,Montanara,613,77,3,0,1,1,0,0,0,1,G,Centralised,7.96,synthetic_omi2024
+Parma,Oltretorrente,552,67,3,3,0,0,0,0,1,1,F,Autonomous (gas),8.24,synthetic_omi2024
+Parma,Centro Storico,845,73,3,2,0,0,0,0,1,0,D,District heating,11.58,synthetic_omi2024
+Parma,San Pancrazio,472,48,2,1,0,1,1,0,0,0,C,Autonomous (gas),9.83,synthetic_omi2024
+Parma,Oltretorrente,864,66,2,2,1,0,0,1,1,0,C,Heat pump,13.09,synthetic_omi2024
+Parma,Cortile San Martino,541,41,1,4,1,0,0,1,0,1,B,Autonomous (gas),13.2,synthetic_omi2024
+Parma,Centro Storico,419,23,2,6,0,0,0,0,1,0,E,Electric,18.22,synthetic_omi2024
+Parma,Vigatto,550,43,2,0,1,0,0,0,0,0,A2,District heating,12.79,synthetic_omi2024
+Parma,San Leonardo,416,28,1,3,1,1,1,1,0,0,D,District heating,14.86,synthetic_omi2024
+Parma,Università / Campus,1136,87,3,1,1,1,1,1,1,0,C,Autonomous (gas),13.06,synthetic_omi2024
+Parma,Cittadella,666,54,3,2,1,0,1,0,0,0,B,Electric,12.33,synthetic_omi2024
+Parma,Vigatto,602,77,3,4,0,1,0,1,1,0,E,Centralised,7.82,synthetic_omi2024
+Parma,Montanara,800,82,2,0,1,1,0,0,0,0,A1,Electric,9.76,synthetic_omi2024
+Parma,Centro Storico,825,60,2,1,0,1,0,0,1,0,D,Electric,13.75,synthetic_omi2024
+Parma,Golese,468,64,3,3,0,1,0,1,0,0,G,Electric,7.31,synthetic_omi2024
+Parma,Università / Campus,648,80,3,1,0,0,0,0,1,1,D,Electric,8.1,synthetic_omi2024
+Parma,Pablo,584,60,2,0,1,1,0,0,0,0,A1,Centralised,9.73,synthetic_omi2024
+Parma,Centro Storico,777,38,2,6,0,1,1,1,1,1,E,District heating,20.45,synthetic_omi2024
+Parma,San Leonardo,629,60,2,5,1,0,0,0,0,0,D,District heating,10.48,synthetic_omi2024
+Parma,San Leonardo,483,64,2,1,1,0,0,0,0,0,E,Heat pump,7.55,synthetic_omi2024
+Parma,Montanara,763,90,3,2,1,0,1,0,0,0,C,Centralised,8.48,synthetic_omi2024
+Parma,Vigatto,783,93,3,2,1,0,0,0,0,0,D,Electric,8.42,synthetic_omi2024
+Parma,Cittadella,586,68,2,0,0,0,0,1,0,0,E,Heat pump,8.62,synthetic_omi2024
+Parma,San Pancrazio,664,63,3,6,0,1,0,1,0,0,B,Autonomous (gas),10.54,synthetic_omi2024
+Parma,Montanara,395,46,1,3,1,0,0,1,0,1,C,District heating,8.59,synthetic_omi2024
+Parma,Centro Storico,550,52,2,2,0,1,0,0,1,0,G,District heating,10.58,synthetic_omi2024
+Parma,San Leonardo,548,79,3,1,0,1,0,0,0,1,D,Electric,6.94,synthetic_omi2024
+Parma,Barriera Bixio,334,39,1,0,1,0,0,0,0,0,A3,District heating,8.56,synthetic_omi2024
+Parma,Barriera Bixio,406,35,1,6,0,0,1,1,0,0,D,Heat pump,11.6,synthetic_omi2024
+Parma,Università / Campus,995,83,3,6,0,0,0,0,1,0,D,Centralised,11.99,synthetic_omi2024
+Parma,Golese,496,47,2,3,0,0,0,1,0,0,C,Centralised,10.55,synthetic_omi2024
+Parma,Oltretorrente,576,47,1,1,0,0,0,0,1,1,E,Centralised,12.26,synthetic_omi2024
+Parma,Cortile San Martino,479,48,2,7,0,1,0,1,0,1,C,Electric,9.98,synthetic_omi2024
+Parma,Vigatto,872,93,3,4,0,0,1,1,1,0,C,Electric,9.38,synthetic_omi2024
+Parma,San Pancrazio,432,53,2,3,0,0,0,0,0,0,B,Centralised,8.15,synthetic_omi2024
+Parma,San Leonardo,568,96,4,0,0,1,0,0,0,0,E,Centralised,5.92,synthetic_omi2024
+Parma,Barriera Bixio,577,74,3,3,1,0,0,1,0,0,F,Autonomous (gas),7.8,synthetic_omi2024
+Parma,Centro Storico,916,58,2,2,1,0,0,1,1,0,D,Autonomous (gas),15.79,synthetic_omi2024
+Parma,Vigatto,540,41,1,1,1,0,0,1,0,1,C,Electric,13.17,synthetic_omi2024
+Parma,Centro Storico,477,50,2,5,1,0,0,1,1,0,E,Electric,9.54,synthetic_omi2024
+Parma,Centro Storico,653,42,2,2,1,0,0,1,1,0,G,District heating,15.55,synthetic_omi2024
+Parma,Centro Storico,980,77,3,1,1,0,0,0,1,0,C,District heating,12.73,synthetic_omi2024
+Parma,Cittadella,706,68,3,5,1,1,0,0,0,1,F,Autonomous (gas),10.38,synthetic_omi2024
+Parma,Oltretorrente,1160,80,3,4,1,0,0,1,1,1,A4,Heat pump,14.5,synthetic_omi2024
+Parma,San Leonardo,1010,95,3,6,1,1,1,1,0,1,B,Autonomous (gas),10.63,synthetic_omi2024
+Parma,Centro Storico,748,58,2,2,0,0,0,0,1,1,A3,Electric,12.9,synthetic_omi2024
+Parma,Centro Storico,1072,72,3,3,1,0,1,0,1,0,B,Centralised,14.89,synthetic_omi2024
+Parma,Barriera Bixio,592,66,2,3,1,0,1,0,0,0,D,Heat pump,8.97,synthetic_omi2024
+Parma,Oltretorrente,478,32,2,1,0,0,0,0,1,1,D,Electric,14.94,synthetic_omi2024
+Parma,San Pancrazio,582,67,3,7,0,1,0,0,0,0,E,Electric,8.69,synthetic_omi2024
+Parma,Università / Campus,514,30,1,0,1,1,0,0,1,0,F,Heat pump,17.13,synthetic_omi2024
+Parma,San Pancrazio,540,85,3,0,1,1,0,0,0,0,C,Heat pump,6.35,synthetic_omi2024
+Parma,Oltretorrente,860,83,3,5,0,0,0,1,1,0,B,Heat pump,10.36,synthetic_omi2024
+Parma,Cittadella,667,49,2,4,1,1,0,1,0,0,B,Centralised,13.61,synthetic_omi2024
+Parma,San Pancrazio,275,18,1,2,0,1,0,0,0,1,G,District heating,15.28,synthetic_omi2024
+Parma,San Pancrazio,419,30,1,1,0,1,1,1,0,0,D,Heat pump,13.97,synthetic_omi2024
+Parma,Università / Campus,962,83,3,1,1,0,0,0,1,0,E,Heat pump,11.59,synthetic_omi2024
+Parma,San Pancrazio,543,76,3,2,1,0,1,1,0,1,G,Electric,7.14,synthetic_omi2024
+Parma,Vigatto,700,98,4,1,1,1,0,1,0,0,G,Heat pump,7.14,synthetic_omi2024
+Parma,Università / Campus,561,34,2,5,0,0,0,1,1,1,E,Centralised,16.5,synthetic_omi2024
+Parma,Centro Storico,868,61,2,4,1,1,0,0,1,0,D,Autonomous (gas),14.23,synthetic_omi2024
+Parma,Cortile San Martino,564,74,3,4,0,1,0,1,0,0,A4,Electric,7.62,synthetic_omi2024
+Parma,San Leonardo,620,69,3,2,0,0,0,0,1,1,D,District heating,8.99,synthetic_omi2024
+Parma,Centro Storico,695,47,2,1,1,1,0,1,1,0,E,Centralised,14.79,synthetic_omi2024
+Parma,Centro Storico,1151,61,2,4,1,1,1,1,1,0,B,District heating,18.87,synthetic_omi2024
+Parma,Centro Storico,617,52,1,0,0,0,1,0,1,0,F,Autonomous (gas),11.87,synthetic_omi2024
+Parma,Montanara,483,46,3,1,0,1,0,0,0,1,A4,Centralised,10.5,synthetic_omi2024
+Parma,Centro Storico,767,79,3,4,0,0,0,0,1,0,F,Autonomous (gas),9.71,synthetic_omi2024
+Parma,Oltretorrente,556,49,2,7,0,0,0,1,1,0,E,Heat pump,11.35,synthetic_omi2024
+Parma,San Pancrazio,546,61,2,3,1,0,0,0,0,0,E,District heating,8.95,synthetic_omi2024
+Parma,San Pancrazio,725,101,3,2,1,0,0,0,0,0,C,Centralised,7.18,synthetic_omi2024
+Parma,Golese,534,39,1,3,1,0,0,1,0,1,A2,Electric,13.69,synthetic_omi2024
+Parma,Barriera Bixio,582,75,2,1,1,0,1,1,0,0,D,Heat pump,7.76,synthetic_omi2024
+Parma,Pablo,799,92,4,0,1,0,0,0,0,0,B,Autonomous (gas),8.68,synthetic_omi2024
+Parma,Centro Storico,1061,69,3,5,1,0,0,0,1,0,A2,Autonomous (gas),15.38,synthetic_omi2024
+Parma,Cortile San Martino,583,85,3,0,0,1,1,0,0,0,D,Autonomous (gas),6.86,synthetic_omi2024
+Parma,Centro Storico,1243,82,3,3,1,1,0,1,1,0,C,District heating,15.16,synthetic_omi2024
+Parma,Barriera Bixio,633,100,4,0,1,0,1,0,0,0,A1,Heat pump,6.33,synthetic_omi2024
+Parma,Università / Campus,879,50,2,2,1,1,0,0,1,0,A2,Heat pump,17.58,synthetic_omi2024
+Parma,Cortile San Martino,650,100,4,1,1,0,0,1,0,1,C,Electric,6.5,synthetic_omi2024
+Parma,Cittadella,734,74,2,0,1,1,0,0,0,0,C,Electric,9.92,synthetic_omi2024
+Parma,Cortile San Martino,588,56,1,5,1,0,0,1,0,0,D,Electric,10.5,synthetic_omi2024
+Parma,Barriera Bixio,465,81,2,2,1,0,0,0,0,1,G,Centralised,5.74,synthetic_omi2024
+Parma,Vigatto,496,66,3,2,0,0,0,0,0,0,E,District heating,7.52,synthetic_omi2024
+Parma,Vigatto,866,101,3,3,1,1,1,1,0,0,C,Electric,8.57,synthetic_omi2024
+Parma,San Leonardo,820,94,4,4,1,0,0,1,0,0,C,Electric,8.72,synthetic_omi2024
+Parma,Pablo,483,46,2,2,1,1,0,1,0,0,D,District heating,10.5,synthetic_omi2024
+Parma,Cortile San Martino,435,73,2,2,0,1,1,1,0,0,D,Electric,5.96,synthetic_omi2024
+Parma,Oltretorrente,713,67,2,2,1,0,0,0,1,1,G,District heating,10.64,synthetic_omi2024
+Parma,Centro Storico,605,33,2,4,1,0,1,0,1,1,C,District heating,18.33,synthetic_omi2024
+Parma,Barriera Bixio,643,56,1,5,1,1,0,1,0,1,A3,Autonomous (gas),11.48,synthetic_omi2024
+Bologna,Centro Storico,693,26,1,3,1,1,0,0,1,0,D,Electric,26.65,synthetic_omi2024
+Bologna,San Donato,1128,68,3,2,0,1,0,1,0,0,C,Autonomous (gas),16.59,synthetic_omi2024
+Bologna,Savena,937,65,3,5,1,1,1,1,0,1,E,Autonomous (gas),14.42,synthetic_omi2024
+Bologna,Reno,713,46,2,6,1,1,1,1,0,0,D,Heat pump,15.5,synthetic_omi2024
+Bologna,Reno,768,55,2,6,1,1,0,1,0,0,E,Heat pump,13.96,synthetic_omi2024
+Bologna,Borgo Panigale,1007,58,2,5,0,1,1,1,0,0,A1,District heating,17.36,synthetic_omi2024
+Bologna,Porto-Saragozza,335,18,2,3,1,1,0,0,0,0,G,Electric,18.61,synthetic_omi2024
+Bologna,San Donato,919,70,3,2,1,0,0,0,0,0,D,Centralised,13.13,synthetic_omi2024
+Bologna,Mazzini,1095,68,2,5,1,0,0,1,0,0,D,Autonomous (gas),16.1,synthetic_omi2024
+Bologna,Reno,1133,98,4,3,1,1,1,1,0,0,D,District heating,11.56,synthetic_omi2024
+Bologna,Reno,864,61,2,3,1,0,0,1,1,0,A3,District heating,14.16,synthetic_omi2024
+Bologna,Reno,1333,90,3,3,1,0,0,1,0,0,C,Heat pump,14.81,synthetic_omi2024
+Bologna,Mazzini,1092,78,3,4,0,1,0,1,1,0,E,Electric,14.0,synthetic_omi2024
+Bologna,Savena,1039,65,2,3,1,1,1,1,0,0,C,Electric,15.98,synthetic_omi2024
+Bologna,San Donato,974,72,3,2,1,0,0,0,0,0,E,Centralised,13.53,synthetic_omi2024
+Bologna,Borgo Panigale,513,37,1,4,0,0,0,1,0,0,B,Heat pump,13.86,synthetic_omi2024
+Bologna,Mazzini,490,26,1,2,0,0,0,1,0,0,C,Autonomous (gas),18.85,synthetic_omi2024
+Bologna,Porto-Saragozza,647,43,2,2,0,0,0,0,0,0,F,Autonomous (gas),15.05,synthetic_omi2024
+Bologna,Savena,649,59,3,2,0,1,1,0,0,1,C,Centralised,11.0,synthetic_omi2024
+Bologna,Porto-Saragozza,442,27,2,3,1,0,1,0,0,0,F,Autonomous (gas),16.37,synthetic_omi2024
+Bologna,Centro Storico,1411,71,3,4,0,0,1,0,1,1,C,District heating,19.87,synthetic_omi2024
+Bologna,San Donato,1045,63,2,0,1,0,1,0,0,1,D,Heat pump,16.59,synthetic_omi2024
+Bologna,Centro Storico,751,42,1,2,0,0,1,0,1,0,E,District heating,17.88,synthetic_omi2024
+Bologna,Savena,738,38,2,3,1,0,1,1,0,0,A4,Heat pump,19.42,synthetic_omi2024
+Bologna,Mazzini,1200,88,3,1,1,1,1,0,0,0,A2,Heat pump,13.64,synthetic_omi2024
+Bologna,Navile,1062,54,2,3,1,0,0,1,0,0,A3,Electric,19.67,synthetic_omi2024
+Bologna,Centro Storico,1114,61,2,1,0,1,0,0,1,1,C,District heating,18.26,synthetic_omi2024
+Bologna,Mazzini,1211,69,3,0,1,0,0,0,1,0,C,Centralised,17.55,synthetic_omi2024
+Bologna,San Donato,1043,60,2,5,1,0,0,1,0,0,A4,Heat pump,17.38,synthetic_omi2024
+Bologna,San Donato,1143,44,1,5,1,1,0,0,0,0,B,District heating,25.98,synthetic_omi2024
+Bologna,Centro Storico,842,33,1,4,1,0,0,0,1,0,G,Centralised,25.52,synthetic_omi2024
+Bologna,Porto-Saragozza,778,46,2,0,1,0,1,0,0,0,A2,Electric,16.91,synthetic_omi2024
+Bologna,Centro Storico,1787,102,3,1,1,1,1,0,1,0,D,Electric,17.52,synthetic_omi2024
+Bologna,Mazzini,1040,66,2,0,1,0,0,1,0,1,A2,Centralised,15.76,synthetic_omi2024
+Bologna,Borgo Panigale,942,77,4,1,1,0,0,0,0,0,C,District heating,12.23,synthetic_omi2024
+Bologna,Savena,1579,109,4,2,1,1,0,0,0,0,C,Centralised,14.49,synthetic_omi2024
+Bologna,Centro Storico,932,69,3,1,0,0,1,0,1,0,E,Heat pump,13.51,synthetic_omi2024
+Bologna,San Donato,546,43,1,3,0,1,0,0,0,1,E,Heat pump,12.7,synthetic_omi2024
+Bologna,Reno,741,45,2,3,0,0,0,1,0,1,F,Centralised,16.47,synthetic_omi2024
+Bologna,Navile,1236,100,3,3,1,0,0,1,0,0,A3,Autonomous (gas),12.36,synthetic_omi2024
+Bologna,San Donato,910,71,3,4,1,1,0,0,0,0,F,District heating,12.82,synthetic_omi2024
+Bologna,San Donato,647,44,1,3,0,1,0,1,0,1,E,Autonomous (gas),14.7,synthetic_omi2024
+Bologna,San Donato,857,89,3,2,0,0,1,0,0,0,F,Heat pump,9.63,synthetic_omi2024
+Bologna,Centro Storico,1081,29,1,5,1,1,1,0,1,0,B,Heat pump,37.28,synthetic_omi2024
+Bologna,Reno,1246,104,4,0,0,1,0,0,0,1,A4,District heating,11.98,synthetic_omi2024
+Bologna,Centro Storico,1161,54,2,0,1,0,0,1,1,0,E,District heating,21.5,synthetic_omi2024
+Bologna,Mazzini,569,36,1,2,1,0,1,0,0,1,G,Heat pump,15.81,synthetic_omi2024
+Bologna,Centro Storico,755,72,2,2,0,0,0,0,1,0,G,Autonomous (gas),10.49,synthetic_omi2024
+Bologna,Reno,956,65,3,6,0,1,0,1,0,0,A1,Heat pump,14.71,synthetic_omi2024
+Bologna,Navile,916,56,2,5,0,0,0,1,0,1,A2,Centralised,16.36,synthetic_omi2024
+Bologna,San Donato,858,44,2,0,1,1,0,1,0,1,C,Centralised,19.5,synthetic_omi2024
+Bologna,Porto-Saragozza,716,40,1,3,0,1,0,1,0,0,D,Centralised,17.9,synthetic_omi2024
+Bologna,Mazzini,1040,57,2,3,1,1,0,1,0,0,B,Centralised,18.25,synthetic_omi2024
+Bologna,Centro Storico,779,31,1,2,1,0,0,1,1,0,E,Centralised,25.13,synthetic_omi2024
+Bologna,Centro Storico,1306,68,2,2,1,0,1,1,1,0,E,Autonomous (gas),19.21,synthetic_omi2024
+Bologna,Reno,443,18,1,3,0,1,1,0,0,0,A1,Heat pump,24.61,synthetic_omi2024
+Bologna,Centro Storico,1132,88,4,1,0,1,0,0,1,0,D,District heating,12.86,synthetic_omi2024
+Bologna,Savena,849,56,2,1,1,1,1,0,0,1,D,Centralised,15.16,synthetic_omi2024
+Bologna,Savena,636,64,2,0,0,0,1,0,0,0,D,Electric,9.94,synthetic_omi2024
+Bologna,San Donato,1081,76,3,2,1,1,0,0,0,0,E,Heat pump,14.22,synthetic_omi2024
+Bologna,Borgo Panigale,933,55,2,1,1,1,0,1,0,0,E,Autonomous (gas),16.96,synthetic_omi2024
+Bologna,Mazzini,1008,51,2,0,1,0,1,1,0,1,B,Electric,19.76,synthetic_omi2024
+Bologna,Mazzini,936,50,2,1,1,0,1,0,0,0,C,Centralised,18.72,synthetic_omi2024
+Bologna,San Donato,506,35,1,3,0,0,0,1,0,0,G,Electric,14.46,synthetic_omi2024
+Bologna,San Donato,488,34,1,2,0,0,0,0,0,1,A3,Autonomous (gas),14.35,synthetic_omi2024
+Bologna,San Donato,689,49,1,4,1,1,0,1,0,1,E,Heat pump,14.06,synthetic_omi2024
+Bologna,Centro Storico,1657,80,2,2,1,0,1,1,1,0,C,Autonomous (gas),20.71,synthetic_omi2024
+Bologna,Navile,783,48,3,3,1,1,0,1,0,1,G,District heating,16.31,synthetic_omi2024
+Bologna,Savena,921,84,4,0,0,0,0,0,0,1,D,Centralised,10.96,synthetic_omi2024
+Bologna,Porto-Saragozza,642,44,2,0,1,1,1,0,0,0,F,Electric,14.59,synthetic_omi2024
+Bologna,Centro Storico,829,50,2,0,1,0,0,1,1,0,G,Centralised,16.58,synthetic_omi2024
+Bologna,Navile,988,83,3,4,1,1,0,0,1,0,E,Heat pump,11.9,synthetic_omi2024
+Bologna,Porto-Saragozza,883,48,2,0,1,1,1,1,0,1,C,District heating,18.4,synthetic_omi2024
+Bologna,Borgo Panigale,1001,75,3,2,1,1,0,1,0,0,F,Centralised,13.35,synthetic_omi2024
+Bologna,San Donato,983,63,2,4,0,1,0,0,1,1,A1,District heating,15.6,synthetic_omi2024
+Bologna,San Donato,1048,58,3,4,0,0,0,0,1,0,E,District heating,18.07,synthetic_omi2024
+Bologna,Borgo Panigale,734,40,2,2,0,1,1,1,0,1,E,Electric,18.35,synthetic_omi2024
+Bologna,Navile,594,32,1,3,1,1,0,0,0,1,C,District heating,18.56,synthetic_omi2024
+Bologna,Centro Storico,988,48,2,1,0,0,0,1,1,1,D,Autonomous (gas),20.58,synthetic_omi2024
+Bologna,Porto-Saragozza,1032,74,3,5,0,0,0,1,1,0,C,Heat pump,13.95,synthetic_omi2024
+Bologna,Borgo Panigale,1114,54,2,4,1,1,0,1,0,1,A3,Autonomous (gas),20.63,synthetic_omi2024
+Bologna,Centro Storico,1289,72,3,1,1,0,0,0,1,0,F,Electric,17.9,synthetic_omi2024
+Bologna,Porto-Saragozza,665,64,2,6,0,0,0,1,0,1,F,Autonomous (gas),10.39,synthetic_omi2024
+Bologna,Reno,865,56,2,1,0,0,0,1,0,0,A1,Centralised,15.45,synthetic_omi2024
+Bologna,Borgo Panigale,761,67,3,3,1,1,0,1,0,0,D,Electric,11.36,synthetic_omi2024
+Bologna,Navile,993,59,3,5,0,1,0,1,0,0,B,District heating,16.83,synthetic_omi2024
+Bologna,Borgo Panigale,710,45,2,2,0,0,0,1,1,1,D,Electric,15.78,synthetic_omi2024
+Bologna,Mazzini,665,39,2,1,0,0,1,1,0,0,C,District heating,17.05,synthetic_omi2024
+Bologna,Navile,937,72,3,1,1,0,1,0,0,0,E,District heating,13.01,synthetic_omi2024
+Bologna,Centro Storico,1050,87,3,1,0,1,1,0,1,0,F,Autonomous (gas),12.07,synthetic_omi2024
+Bologna,Navile,1191,72,2,7,1,0,0,0,0,0,B,Heat pump,16.54,synthetic_omi2024
+Bologna,Borgo Panigale,844,50,2,2,0,1,0,0,0,1,B,District heating,16.88,synthetic_omi2024
+Bologna,Savena,434,27,1,4,0,0,0,1,0,0,D,Centralised,16.07,synthetic_omi2024
+Bologna,Mazzini,1512,109,4,3,1,1,0,1,0,1,A3,Autonomous (gas),13.87,synthetic_omi2024
+Bologna,Borgo Panigale,1577,99,4,3,1,0,0,1,0,1,A3,Heat pump,15.93,synthetic_omi2024
+Bologna,Porto-Saragozza,659,46,1,0,0,0,0,1,0,0,B,Autonomous (gas),14.33,synthetic_omi2024
+Bologna,Navile,780,71,3,4,1,0,0,0,0,0,E,Heat pump,10.99,synthetic_omi2024
+Bologna,Savena,534,54,2,0,0,0,0,0,0,1,A1,Autonomous (gas),9.89,synthetic_omi2024
+Bologna,San Donato,867,88,3,7,0,0,0,1,0,0,F,District heating,9.85,synthetic_omi2024
+Bologna,Navile,959,95,4,1,0,0,0,1,0,0,E,Heat pump,10.09,synthetic_omi2024
+Bologna,Reno,835,50,2,3,1,0,0,1,0,1,C,Heat pump,16.7,synthetic_omi2024
+Bologna,Navile,531,35,1,1,0,1,1,0,0,0,E,Electric,15.17,synthetic_omi2024
+Bologna,Porto-Saragozza,1046,48,1,5,1,1,0,1,0,0,C,Autonomous (gas),21.79,synthetic_omi2024
+Bologna,Reno,378,47,1,1,0,1,0,0,0,0,D,Heat pump,8.04,synthetic_omi2024
+Bologna,Reno,885,57,3,2,0,0,1,1,0,1,B,Electric,15.53,synthetic_omi2024
+Bologna,Mazzini,1075,67,2,4,0,1,1,1,0,0,C,Heat pump,16.04,synthetic_omi2024
+Bologna,Navile,814,55,2,1,1,1,1,0,0,0,D,District heating,14.8,synthetic_omi2024
+Bologna,Borgo Panigale,958,65,3,2,0,1,1,1,0,0,A1,Centralised,14.74,synthetic_omi2024
+Bologna,Navile,510,57,2,0,0,0,1,0,0,1,A2,Heat pump,8.95,synthetic_omi2024
+Bologna,Savena,900,75,3,0,0,1,1,0,0,1,E,District heating,12.0,synthetic_omi2024
+Bologna,Mazzini,744,59,2,6,1,1,0,1,0,0,A4,Electric,12.61,synthetic_omi2024
+Bologna,San Donato,700,47,2,1,1,1,0,1,0,0,D,Centralised,14.89,synthetic_omi2024
+Bologna,San Donato,986,67,2,3,1,1,0,1,0,1,A3,Heat pump,14.72,synthetic_omi2024
+Bologna,Porto-Saragozza,769,41,2,3,1,1,0,1,0,0,D,Centralised,18.76,synthetic_omi2024
+Bologna,San Donato,933,66,3,0,0,1,1,0,0,1,A4,Electric,14.14,synthetic_omi2024
+Bologna,San Donato,642,59,2,1,0,1,0,1,0,0,A3,Autonomous (gas),10.88,synthetic_omi2024
+Bologna,Savena,918,66,3,2,1,0,0,0,0,0,D,Centralised,13.91,synthetic_omi2024
+Bologna,San Donato,1142,99,4,5,1,1,1,1,0,0,E,District heating,11.54,synthetic_omi2024
+Bologna,Mazzini,885,45,1,1,0,1,1,1,1,1,B,Heat pump,19.67,synthetic_omi2024
+Bologna,Mazzini,1305,90,3,5,1,1,1,1,0,0,E,District heating,14.5,synthetic_omi2024
+Bologna,Navile,1056,52,1,7,0,0,0,0,1,1,A2,Electric,20.31,synthetic_omi2024
+Bologna,Centro Storico,1412,56,2,1,0,0,0,0,1,0,B,Autonomous (gas),25.21,synthetic_omi2024
+Bologna,Centro Storico,1407,78,3,2,1,1,1,0,1,0,E,Autonomous (gas),18.04,synthetic_omi2024
+Bologna,Mazzini,540,29,1,3,1,1,0,1,0,0,G,Heat pump,18.62,synthetic_omi2024
+Bologna,Borgo Panigale,914,49,2,6,0,1,0,0,1,1,C,District heating,18.65,synthetic_omi2024
+Bologna,Mazzini,953,41,1,5,0,1,0,1,0,0,A1,District heating,23.24,synthetic_omi2024
+Bologna,Borgo Panigale,729,51,2,1,1,1,0,0,0,0,F,Centralised,14.29,synthetic_omi2024
+Bologna,Porto-Saragozza,771,66,3,0,0,1,1,0,0,1,F,Electric,11.68,synthetic_omi2024
+Bologna,Mazzini,726,58,3,7,1,0,0,1,0,0,E,Autonomous (gas),12.52,synthetic_omi2024
+Bologna,Porto-Saragozza,808,66,2,1,1,0,0,1,0,0,F,Electric,12.24,synthetic_omi2024
+Bologna,Centro Storico,1215,81,4,4,0,1,0,0,1,0,A2,District heating,15.0,synthetic_omi2024
+Bologna,Navile,1134,69,3,3,1,0,0,1,0,0,A2,District heating,16.43,synthetic_omi2024
+Bologna,Mazzini,885,51,1,5,0,1,1,1,0,0,A2,District heating,17.35,synthetic_omi2024
+Bologna,Centro Storico,632,18,1,1,1,0,0,0,1,0,F,Electric,35.11,synthetic_omi2024
+Bologna,San Donato,841,74,3,1,0,1,1,1,0,0,D,Electric,11.36,synthetic_omi2024
+Bologna,Reno,783,39,2,3,1,0,1,0,0,1,C,Heat pump,20.08,synthetic_omi2024
+Bologna,Reno,999,77,3,2,1,0,0,0,0,0,C,Heat pump,12.97,synthetic_omi2024
+Bologna,Reno,895,64,2,4,0,1,0,0,0,0,A2,District heating,13.98,synthetic_omi2024
+Bologna,Centro Storico,1009,63,2,1,0,0,1,0,1,0,D,Electric,16.02,synthetic_omi2024
+Bologna,San Donato,1025,73,3,3,1,1,0,0,0,0,D,Centralised,14.04,synthetic_omi2024
+Bologna,Savena,1054,78,2,6,0,1,0,1,0,0,F,District heating,13.51,synthetic_omi2024
+Bologna,Borgo Panigale,1094,71,2,6,0,1,0,0,0,0,A1,District heating,15.41,synthetic_omi2024
+Bologna,Reno,701,38,1,2,1,0,0,1,0,0,D,Centralised,18.45,synthetic_omi2024
+Bologna,San Donato,868,80,3,1,1,1,0,0,0,0,G,Electric,10.85,synthetic_omi2024
+Bologna,Reno,686,53,2,5,0,0,0,1,0,0,E,Electric,12.94,synthetic_omi2024
+Bologna,Navile,947,64,3,1,0,0,1,1,0,0,B,Centralised,14.8,synthetic_omi2024
+Bologna,Borgo Panigale,665,64,2,3,1,1,0,1,0,0,C,District heating,10.39,synthetic_omi2024
+Bologna,Centro Storico,1067,52,1,1,0,0,0,0,1,0,B,Heat pump,20.52,synthetic_omi2024
+Bologna,Savena,1142,77,3,6,1,1,0,0,1,0,A3,Heat pump,14.83,synthetic_omi2024
+Bologna,San Donato,993,54,2,0,0,1,1,0,0,0,C,Electric,18.39,synthetic_omi2024
+Bologna,Reno,870,39,1,0,0,0,1,1,0,0,B,Centralised,22.31,synthetic_omi2024
+Bologna,Savena,1442,68,3,3,1,1,1,1,1,0,A4,District heating,21.21,synthetic_omi2024
+Bologna,Savena,818,44,1,4,1,1,1,0,0,0,E,District heating,18.59,synthetic_omi2024
+Bologna,Mazzini,1119,77,3,3,1,0,0,0,0,0,E,Centralised,14.53,synthetic_omi2024
+Bologna,Porto-Saragozza,1297,59,1,1,1,1,1,1,0,0,B,Electric,21.98,synthetic_omi2024
+Bologna,Reno,759,54,2,4,0,0,1,0,0,0,F,Electric,14.06,synthetic_omi2024
+Bologna,Borgo Panigale,714,45,2,1,1,0,0,0,0,1,B,Heat pump,15.87,synthetic_omi2024
+Bologna,Centro Storico,1134,57,2,7,1,0,0,1,1,0,C,Centralised,19.89,synthetic_omi2024
+Bologna,Navile,849,53,1,1,1,0,0,0,1,0,B,Centralised,16.02,synthetic_omi2024
+Bologna,Mazzini,635,44,1,0,1,0,0,0,0,0,D,Autonomous (gas),14.43,synthetic_omi2024
+Bologna,Savena,1198,79,3,3,1,1,1,1,0,0,D,Electric,15.16,synthetic_omi2024
+Bologna,Mazzini,784,54,2,3,1,0,0,1,0,0,A2,Autonomous (gas),14.52,synthetic_omi2024
+Bologna,Savena,822,60,1,5,0,0,0,1,0,0,A2,Heat pump,13.7,synthetic_omi2024
+Bologna,Reno,659,44,1,2,0,1,0,1,0,1,B,District heating,14.98,synthetic_omi2024
+Bologna,Mazzini,1018,73,3,2,1,0,1,0,0,0,F,Heat pump,13.95,synthetic_omi2024
+Bologna,Borgo Panigale,807,45,1,2,0,1,1,0,1,0,D,Autonomous (gas),17.93,synthetic_omi2024
+Bologna,Navile,779,40,1,2,0,1,0,0,0,0,A1,Centralised,19.48,synthetic_omi2024
+Bologna,Reno,866,54,2,2,1,0,0,1,0,0,G,Electric,16.04,synthetic_omi2024
+Bologna,Porto-Saragozza,1120,62,3,5,1,1,1,0,0,0,C,Centralised,18.06,synthetic_omi2024
+Bologna,Savena,753,43,1,2,1,1,1,0,0,0,D,Electric,17.51,synthetic_omi2024
+Bologna,San Donato,497,18,1,4,0,0,1,1,0,0,E,District heating,27.61,synthetic_omi2024
+Bologna,Navile,723,74,3,1,0,1,0,0,0,0,D,Autonomous (gas),9.77,synthetic_omi2024
+Bologna,San Donato,644,52,2,4,0,0,1,1,0,1,F,Autonomous (gas),12.38,synthetic_omi2024
+Bologna,Savena,852,44,1,3,0,0,0,1,0,0,B,Autonomous (gas),19.36,synthetic_omi2024
+Bologna,Reno,496,38,2,1,0,0,0,0,0,1,E,Heat pump,13.05,synthetic_omi2024
+Bologna,San Donato,742,49,2,3,1,1,1,1,0,0,G,Centralised,15.14,synthetic_omi2024
+Bologna,Mazzini,662,54,2,2,1,0,0,0,0,1,E,Heat pump,12.26,synthetic_omi2024
+Bologna,Centro Storico,1285,83,4,1,0,1,1,1,1,0,D,Heat pump,15.48,synthetic_omi2024
+Bologna,Porto-Saragozza,771,48,2,3,0,1,0,1,0,0,D,Heat pump,16.06,synthetic_omi2024
+Bologna,Mazzini,629,55,2,1,1,1,0,0,0,0,F,Electric,11.44,synthetic_omi2024
+Bologna,Navile,956,52,2,1,1,1,0,1,0,0,F,Autonomous (gas),18.38,synthetic_omi2024
+Bologna,Reno,936,51,2,7,1,1,0,1,0,1,C,Autonomous (gas),18.35,synthetic_omi2024
+Bologna,Savena,680,55,2,2,1,1,0,0,0,0,D,District heating,12.36,synthetic_omi2024
+Bologna,Centro Storico,1757,60,3,4,1,0,1,1,1,1,D,Autonomous (gas),29.28,synthetic_omi2024
+Bologna,San Donato,617,53,2,2,1,1,0,0,0,0,E,Heat pump,11.64,synthetic_omi2024
+Bologna,Borgo Panigale,851,40,1,2,1,0,0,1,0,0,A1,Electric,21.27,synthetic_omi2024
+Bologna,Mazzini,784,54,1,3,0,1,0,1,0,0,D,Centralised,14.52,synthetic_omi2024
+Bologna,Porto-Saragozza,1031,75,3,1,1,0,0,0,0,0,D,Centralised,13.75,synthetic_omi2024
+Bologna,Porto-Saragozza,886,57,2,3,1,0,0,1,0,0,A1,Electric,15.54,synthetic_omi2024
+Bologna,Reno,1004,93,3,4,0,0,0,1,1,0,E,District heating,10.8,synthetic_omi2024
+Bologna,San Donato,747,55,1,7,0,1,0,0,0,0,E,Autonomous (gas),13.58,synthetic_omi2024
+Bologna,Porto-Saragozza,925,78,2,1,0,0,1,0,0,0,B,Autonomous (gas),11.86,synthetic_omi2024
+Bologna,Savena,1178,62,1,2,1,1,1,0,0,0,C,Heat pump,19.0,synthetic_omi2024
+Bologna,Centro Storico,1445,51,2,7,1,0,1,1,1,0,D,District heating,28.33,synthetic_omi2024
+Bologna,Mazzini,859,54,2,5,0,0,0,1,0,1,C,Heat pump,15.91,synthetic_omi2024
+Bologna,Mazzini,453,18,1,0,1,0,1,1,0,0,G,Autonomous (gas),25.17,synthetic_omi2024
+Bologna,San Donato,722,80,3,4,1,0,0,0,0,1,G,Autonomous (gas),9.03,synthetic_omi2024
+Bologna,Mazzini,843,30,1,1,1,0,1,1,0,0,D,District heating,28.1,synthetic_omi2024
+Bologna,Borgo Panigale,924,77,3,1,0,1,0,1,0,0,A1,District heating,12.0,synthetic_omi2024
+Bologna,Porto-Saragozza,1038,68,2,4,0,0,1,1,0,0,D,Centralised,15.26,synthetic_omi2024
+Bologna,Reno,1182,81,3,5,1,0,0,1,0,1,C,District heating,14.59,synthetic_omi2024
+Bologna,Porto-Saragozza,537,40,1,2,1,0,0,0,0,0,D,Electric,13.43,synthetic_omi2024
+Bologna,Navile,728,42,1,5,1,0,1,0,0,0,B,District heating,17.33,synthetic_omi2024
+Bologna,Reno,1042,62,2,4,1,1,1,1,0,1,D,Electric,16.81,synthetic_omi2024
+Bologna,Navile,604,25,1,1,1,0,1,1,0,0,E,Electric,24.16,synthetic_omi2024
+Bologna,Mazzini,653,54,2,1,1,1,0,1,0,0,E,District heating,12.09,synthetic_omi2024
+Bologna,Borgo Panigale,559,59,2,2,1,0,1,1,0,0,F,Autonomous (gas),9.47,synthetic_omi2024
+Bologna,Reno,970,61,3,0,1,1,0,1,0,0,G,Centralised,15.9,synthetic_omi2024
+Bologna,Porto-Saragozza,1221,74,2,5,0,0,1,1,0,1,D,Centralised,16.5,synthetic_omi2024
+Bologna,Mazzini,1096,113,4,1,1,0,0,1,1,0,G,District heating,9.7,synthetic_omi2024
+Bologna,Navile,505,44,1,3,0,0,0,1,0,1,E,Electric,11.48,synthetic_omi2024
+Bologna,Navile,914,80,3,0,1,1,0,0,0,0,D,District heating,11.43,synthetic_omi2024
+Bologna,Mazzini,825,51,2,5,1,1,0,1,0,1,E,District heating,16.18,synthetic_omi2024
+Bologna,Reno,673,40,1,2,1,1,0,1,0,0,D,Heat pump,16.82,synthetic_omi2024
+Bologna,San Donato,1008,48,2,4,1,0,0,1,0,0,D,Electric,21.0,synthetic_omi2024
+Bologna,Savena,700,55,2,0,0,0,0,0,0,1,E,Centralised,12.73,synthetic_omi2024
+Bologna,Porto-Saragozza,687,18,1,3,1,1,0,1,1,0,C,District heating,38.17,synthetic_omi2024
+Bologna,Navile,972,82,3,1,1,1,0,1,0,0,D,Autonomous (gas),11.85,synthetic_omi2024
+Bologna,Porto-Saragozza,1000,70,3,0,1,0,0,1,0,1,A1,Electric,14.29,synthetic_omi2024
+Bologna,San Donato,564,70,2,1,0,1,0,0,0,0,D,District heating,8.06,synthetic_omi2024
+Bologna,Borgo Panigale,921,47,2,4,1,0,1,1,0,0,C,Electric,19.6,synthetic_omi2024
+Bologna,Reno,1052,64,3,2,1,1,1,1,0,0,B,District heating,16.44,synthetic_omi2024
+Bologna,Navile,874,71,2,3,0,1,0,0,0,0,B,Autonomous (gas),12.31,synthetic_omi2024
+Bologna,San Donato,854,39,1,3,1,0,0,1,0,0,A2,District heating,21.9,synthetic_omi2024
+Bologna,Reno,792,39,2,6,1,0,1,1,1,1,D,District heating,20.31,synthetic_omi2024
+Bologna,Navile,820,54,2,1,1,0,1,0,0,1,E,Heat pump,15.19,synthetic_omi2024
+Bologna,Mazzini,905,53,1,2,0,0,0,1,0,0,D,Electric,17.08,synthetic_omi2024
+Bologna,Reno,886,73,3,7,0,0,0,1,0,0,C,Electric,12.14,synthetic_omi2024
+Bologna,San Donato,936,34,2,4,1,1,1,1,1,0,E,Centralised,27.53,synthetic_omi2024
+Bologna,Navile,887,58,2,1,1,0,0,0,0,1,C,Heat pump,15.29,synthetic_omi2024
+Bologna,Reno,857,60,3,2,1,1,0,0,0,1,E,District heating,14.28,synthetic_omi2024
+Bologna,Mazzini,839,59,2,4,1,0,0,0,0,0,E,Heat pump,14.22,synthetic_omi2024
+Bologna,Navile,454,25,1,0,0,1,0,1,0,0,D,Electric,18.16,synthetic_omi2024
+Bologna,Porto-Saragozza,749,25,1,0,1,1,1,0,0,1,G,Heat pump,29.96,synthetic_omi2024
+Bologna,Navile,677,58,2,7,0,1,1,1,0,0,C,District heating,11.67,synthetic_omi2024
+Bologna,Borgo Panigale,685,45,1,3,0,1,0,0,0,1,E,Autonomous (gas),15.22,synthetic_omi2024
+Bologna,Reno,759,35,1,5,0,1,0,1,0,0,E,District heating,21.69,synthetic_omi2024
+Bologna,Mazzini,435,37,1,6,0,1,0,0,0,0,G,District heating,11.76,synthetic_omi2024
+Bologna,Porto-Saragozza,764,77,3,4,0,1,0,0,0,0,A1,District heating,9.92,synthetic_omi2024
+Bologna,Savena,1187,99,3,3,0,0,1,1,0,0,C,Centralised,11.99,synthetic_omi2024
+Bologna,Mazzini,622,54,2,5,1,1,0,1,0,0,E,Centralised,11.52,synthetic_omi2024
+Bologna,Navile,1207,88,3,0,1,1,0,0,1,0,D,Autonomous (gas),13.72,synthetic_omi2024
+Bologna,Navile,629,49,2,7,1,1,0,1,0,0,D,Heat pump,12.84,synthetic_omi2024
+Bologna,Mazzini,772,67,3,0,1,0,0,1,0,0,D,District heating,11.52,synthetic_omi2024
+Bologna,Reno,965,66,2,4,1,0,0,1,0,0,F,Electric,14.62,synthetic_omi2024
+Bologna,Borgo Panigale,799,54,2,3,1,1,1,1,0,0,A4,Electric,14.8,synthetic_omi2024
+Bologna,Porto-Saragozza,760,87,3,2,1,0,0,1,0,0,D,Electric,8.74,synthetic_omi2024
+Bologna,Mazzini,798,70,3,4,0,0,1,1,0,0,C,Autonomous (gas),11.4,synthetic_omi2024
+Bologna,Reno,871,49,2,2,0,1,0,1,1,0,A2,Electric,17.78,synthetic_omi2024
+Bologna,Savena,664,45,2,7,1,0,0,1,0,1,E,Autonomous (gas),14.76,synthetic_omi2024
+Bologna,Borgo Panigale,670,45,2,2,1,0,1,0,0,1,D,District heating,14.89,synthetic_omi2024
+Bologna,Mazzini,1095,78,3,3,1,0,0,0,0,0,A2,Centralised,14.04,synthetic_omi2024
+Bologna,Borgo Panigale,750,33,1,1,0,0,1,0,1,1,D,Centralised,22.73,synthetic_omi2024
+Bologna,Reno,696,38,1,7,0,0,0,0,0,0,C,Autonomous (gas),18.32,synthetic_omi2024
+Bologna,San Donato,1199,97,3,3,1,1,1,0,0,0,C,Heat pump,12.36,synthetic_omi2024
+Bologna,Reno,677,31,1,4,0,1,0,0,0,0,B,Electric,21.84,synthetic_omi2024
+Bologna,San Donato,527,28,1,3,0,1,0,1,0,0,E,Heat pump,18.82,synthetic_omi2024
+Bologna,Reno,954,49,1,5,0,1,0,1,0,0,A4,Heat pump,19.47,synthetic_omi2024
+Bologna,Borgo Panigale,1045,82,3,4,1,0,1,1,0,1,B,Electric,12.74,synthetic_omi2024
+Bologna,San Donato,1048,64,2,1,1,0,0,1,0,1,C,District heating,16.38,synthetic_omi2024
+Bologna,San Donato,516,44,2,7,0,0,0,1,0,0,E,Electric,11.73,synthetic_omi2024
+Bologna,Porto-Saragozza,667,36,2,4,0,1,0,1,0,0,A1,Centralised,18.53,synthetic_omi2024
+Bologna,Savena,492,23,1,2,0,0,0,1,0,0,C,Electric,21.39,synthetic_omi2024
+Bologna,San Donato,1122,67,3,5,1,1,0,1,0,0,D,Electric,16.75,synthetic_omi2024
+Bologna,Centro Storico,986,46,2,3,1,0,1,1,1,0,E,Electric,21.43,synthetic_omi2024
+Bologna,Porto-Saragozza,1202,62,3,1,1,0,1,1,1,0,D,Electric,19.39,synthetic_omi2024
+Bologna,San Donato,585,69,3,0,0,1,1,0,0,0,F,Autonomous (gas),8.48,synthetic_omi2024
+Bologna,Centro Storico,1551,73,3,1,1,1,1,1,1,0,E,Centralised,21.25,synthetic_omi2024
+Bologna,Borgo Panigale,1421,97,5,2,0,1,1,1,0,0,B,Heat pump,14.65,synthetic_omi2024
+Bologna,San Donato,1359,75,3,6,1,0,1,1,0,1,F,Heat pump,18.12,synthetic_omi2024
+Bologna,Centro Storico,1133,71,3,1,0,1,0,1,1,1,D,Centralised,15.96,synthetic_omi2024
+Bologna,Reno,903,68,2,7,1,0,0,0,0,0,C,Electric,13.28,synthetic_omi2024
+Bologna,Centro Storico,1472,79,3,3,1,1,0,1,1,1,D,Autonomous (gas),18.63,synthetic_omi2024
+Bologna,Centro Storico,1193,71,2,4,0,0,0,1,1,1,C,District heating,16.8,synthetic_omi2024
+Bologna,San Donato,734,43,2,0,0,1,0,0,0,0,B,Electric,17.07,synthetic_omi2024
+Bologna,Borgo Panigale,747,67,3,5,0,1,0,1,0,0,E,Autonomous (gas),11.15,synthetic_omi2024
+Bologna,Navile,970,94,3,5,0,1,0,1,0,0,D,District heating,10.32,synthetic_omi2024
+Bologna,Borgo Panigale,1014,85,3,5,1,0,1,1,0,0,D,Autonomous (gas),11.93,synthetic_omi2024
+Bologna,Savena,609,35,1,5,0,0,0,1,0,0,C,Heat pump,17.4,synthetic_omi2024
+Bologna,Borgo Panigale,1456,73,3,5,1,1,1,1,0,0,F,Heat pump,19.95,synthetic_omi2024
+Bologna,Savena,823,59,2,1,0,1,0,0,0,0,D,Centralised,13.95,synthetic_omi2024
+Bologna,Navile,380,27,1,2,0,1,0,0,0,0,E,District heating,14.07,synthetic_omi2024
+Bologna,Borgo Panigale,684,43,2,2,0,0,0,0,0,1,B,Centralised,15.91,synthetic_omi2024
+Bologna,San Donato,897,54,2,3,1,1,0,1,0,1,E,Heat pump,16.61,synthetic_omi2024
+Bologna,Centro Storico,783,34,1,2,0,1,0,0,1,0,B,District heating,23.03,synthetic_omi2024
+Bologna,Porto-Saragozza,1029,63,2,2,1,1,0,1,0,1,C,Centralised,16.33,synthetic_omi2024
+Bologna,Mazzini,906,58,2,1,0,0,0,0,1,0,C,Centralised,15.62,synthetic_omi2024
+Bologna,Porto-Saragozza,725,39,2,2,1,0,0,0,0,0,D,Electric,18.59,synthetic_omi2024
+Bologna,Reno,402,28,1,1,0,0,0,0,0,1,G,Electric,14.36,synthetic_omi2024
+Bologna,Reno,656,37,1,3,1,1,0,0,0,1,C,Heat pump,17.73,synthetic_omi2024
+Bologna,Mazzini,674,47,2,3,1,1,0,0,0,0,D,District heating,14.34,synthetic_omi2024
+Bologna,Centro Storico,1212,74,3,4,1,1,0,0,1,0,C,Heat pump,16.38,synthetic_omi2024
+Bologna,Porto-Saragozza,592,26,1,1,1,0,1,0,0,1,E,Centralised,22.77,synthetic_omi2024
+Bologna,Savena,996,63,3,4,1,1,0,1,0,0,E,Electric,15.81,synthetic_omi2024
+Bologna,Reno,870,58,2,1,1,1,1,1,0,0,F,Centralised,15.0,synthetic_omi2024
+Bologna,Mazzini,969,67,2,3,0,1,0,0,0,0,D,Autonomous (gas),14.46,synthetic_omi2024
+Bologna,Borgo Panigale,692,40,1,4,1,0,1,1,0,0,E,Electric,17.3,synthetic_omi2024
+Bologna,Borgo Panigale,794,49,2,0,1,0,0,1,0,0,B,Electric,16.2,synthetic_omi2024
+Bologna,Navile,1280,89,4,1,0,1,1,1,0,0,A1,Autonomous (gas),14.38,synthetic_omi2024
+Bologna,Savena,746,69,2,1,1,0,1,0,0,1,E,Electric,10.81,synthetic_omi2024
+Bologna,Savena,1285,92,3,3,1,0,0,0,0,0,A3,Heat pump,13.97,synthetic_omi2024
+Bologna,Navile,969,67,2,3,0,0,0,1,0,0,A1,Heat pump,14.46,synthetic_omi2024
+Bologna,Navile,907,61,3,0,1,1,1,0,0,0,D,Autonomous (gas),14.87,synthetic_omi2024
+Bologna,Porto-Saragozza,1001,73,2,2,0,0,1,0,0,0,D,Electric,13.71,synthetic_omi2024
+Bologna,Navile,1149,80,3,2,1,0,0,0,0,1,D,Heat pump,14.36,synthetic_omi2024
+Bologna,Borgo Panigale,581,37,1,3,1,0,1,0,1,0,G,District heating,15.7,synthetic_omi2024
+Bologna,Centro Storico,1129,48,1,0,1,0,1,0,1,0,B,Autonomous (gas),23.52,synthetic_omi2024
+Bologna,Navile,434,19,1,6,1,1,0,1,0,0,D,Autonomous (gas),22.84,synthetic_omi2024
+Bologna,Mazzini,694,48,2,3,0,0,0,1,0,1,A1,Centralised,14.46,synthetic_omi2024
+Bologna,Savena,898,52,2,5,1,1,0,1,0,0,F,Heat pump,17.27,synthetic_omi2024
+Bologna,Reno,1029,51,2,2,1,1,0,1,0,0,E,Autonomous (gas),20.18,synthetic_omi2024
+Bologna,Borgo Panigale,959,82,2,5,1,0,0,0,0,0,C,Electric,11.7,synthetic_omi2024
+Bologna,Centro Storico,1103,68,2,7,0,1,0,0,1,1,A2,Centralised,16.22,synthetic_omi2024
+Bologna,Navile,685,30,1,5,1,0,1,1,0,1,B,Autonomous (gas),22.83,synthetic_omi2024
+Bologna,Porto-Saragozza,1087,79,2,3,1,0,1,0,1,0,D,Heat pump,13.76,synthetic_omi2024
+Bologna,San Donato,918,74,3,4,0,0,0,1,0,0,C,Electric,12.41,synthetic_omi2024
+Bologna,Centro Storico,880,35,1,3,1,1,0,0,1,0,F,Autonomous (gas),25.14,synthetic_omi2024
+Bologna,Reno,591,39,1,1,1,0,0,0,0,0,B,Heat pump,15.15,synthetic_omi2024
+Bologna,Reno,801,77,3,3,0,1,1,1,0,0,D,Autonomous (gas),10.4,synthetic_omi2024
+Bologna,San Donato,759,32,1,3,1,1,0,1,0,1,A2,Electric,23.72,synthetic_omi2024
+Modena,Semicentro,605,31,1,1,1,1,0,1,0,0,A2,District heating,19.52,synthetic_omi2024
+Modena,Nord,666,115,3,3,1,0,0,1,0,0,E,Electric,5.79,synthetic_omi2024
+Modena,Centro,461,44,2,3,0,0,0,1,1,0,E,Autonomous (gas),10.48,synthetic_omi2024
+Modena,Est,590,87,3,3,0,0,1,1,0,0,D,Heat pump,6.78,synthetic_omi2024
+Modena,Sud,461,43,1,4,0,0,0,1,0,1,D,Heat pump,10.72,synthetic_omi2024
+Modena,Est,406,59,2,2,1,1,0,0,0,0,E,Autonomous (gas),6.88,synthetic_omi2024
+Modena,Sud,803,127,4,3,0,0,0,1,0,0,D,District heating,6.32,synthetic_omi2024
+Modena,Sud,730,107,4,5,0,0,0,1,0,0,D,Centralised,6.82,synthetic_omi2024
+Modena,Nord,543,91,3,2,0,0,0,1,0,0,C,Autonomous (gas),5.97,synthetic_omi2024
+Modena,Periferia,529,63,3,6,0,1,1,0,0,0,C,District heating,8.4,synthetic_omi2024
+Modena,Ovest,623,85,2,7,1,1,0,0,1,0,E,Centralised,7.33,synthetic_omi2024
+Modena,Est,713,70,3,2,1,1,1,0,0,0,E,Heat pump,10.19,synthetic_omi2024
+Modena,Semicentro,244,19,1,1,0,0,0,0,0,0,D,Centralised,12.84,synthetic_omi2024
+Modena,Periferia,560,60,2,4,0,0,1,1,1,0,A2,Heat pump,9.33,synthetic_omi2024
+Modena,Semicentro,529,80,2,2,0,1,0,0,0,0,D,Centralised,6.61,synthetic_omi2024
+Modena,Est,699,81,3,4,1,0,0,1,0,0,E,Centralised,8.63,synthetic_omi2024
+Modena,Centro,773,81,3,5,0,1,0,0,1,0,A1,Centralised,9.54,synthetic_omi2024
+Modena,Ovest,482,44,2,1,1,0,0,0,0,1,D,Electric,10.95,synthetic_omi2024
+Modena,Periferia,912,72,3,6,1,1,1,1,0,0,E,Heat pump,12.67,synthetic_omi2024
+Modena,Sud,695,90,3,3,1,0,0,0,0,1,D,Autonomous (gas),7.72,synthetic_omi2024
+Modena,Centro,634,108,4,1,0,0,0,0,1,0,A2,Electric,5.87,synthetic_omi2024
+Modena,Centro,483,46,1,6,1,0,0,1,1,0,E,Heat pump,10.5,synthetic_omi2024
+Modena,Ovest,524,43,2,5,1,1,0,0,0,0,C,Heat pump,12.19,synthetic_omi2024
+Modena,Semicentro,820,85,3,6,1,1,0,0,0,0,D,Autonomous (gas),9.65,synthetic_omi2024
+Modena,Ovest,536,36,1,1,1,0,1,0,0,1,D,Centralised,14.89,synthetic_omi2024
+Modena,Est,518,32,1,5,1,1,1,0,0,1,A2,Centralised,16.19,synthetic_omi2024
+Modena,Semicentro,506,48,2,0,0,1,1,0,0,1,B,Electric,10.54,synthetic_omi2024
+Modena,Semicentro,256,18,1,0,1,1,0,1,0,0,G,District heating,14.22,synthetic_omi2024
+Modena,Nord,605,81,3,6,0,1,0,1,0,0,E,Autonomous (gas),7.47,synthetic_omi2024
+Modena,Centro,519,72,3,0,1,0,0,0,1,0,B,District heating,7.21,synthetic_omi2024
+Modena,Est,596,83,3,5,0,1,0,1,0,0,G,Autonomous (gas),7.18,synthetic_omi2024
+Modena,Centro,751,59,2,4,1,1,0,1,1,0,B,Heat pump,12.73,synthetic_omi2024
+Modena,Nord,621,90,3,1,0,1,0,0,1,0,D,Centralised,6.9,synthetic_omi2024
+Modena,Est,908,96,4,3,0,1,1,1,0,1,C,Electric,9.46,synthetic_omi2024
+Modena,Centro,991,70,3,3,1,1,1,1,1,1,A2,Electric,14.16,synthetic_omi2024
+Modena,Ovest,860,102,3,1,0,0,0,1,0,0,A1,Electric,8.43,synthetic_omi2024
+Modena,Periferia,920,73,2,1,1,1,1,0,0,1,C,Heat pump,12.6,synthetic_omi2024
+Modena,Periferia,780,86,3,2,0,0,1,0,0,1,A3,District heating,9.07,synthetic_omi2024
+Modena,Sud,530,39,2,6,0,1,0,1,1,0,D,Centralised,13.59,synthetic_omi2024
+Modena,Ovest,766,65,3,1,1,1,0,1,1,0,B,Autonomous (gas),11.78,synthetic_omi2024
+Modena,Centro,1064,94,4,1,1,1,0,0,1,1,D,Autonomous (gas),11.32,synthetic_omi2024
+Modena,Ovest,490,52,2,0,0,0,0,0,0,0,D,District heating,9.42,synthetic_omi2024
+Modena,Sud,820,102,4,5,0,1,1,1,0,0,E,Autonomous (gas),8.04,synthetic_omi2024
+Modena,Est,688,78,2,1,1,0,0,0,0,0,A2,Electric,8.82,synthetic_omi2024
+Modena,Periferia,529,74,3,3,0,0,1,1,0,0,G,Centralised,7.15,synthetic_omi2024
+Modena,Sud,575,61,2,0,1,0,0,0,0,0,B,Autonomous (gas),9.43,synthetic_omi2024
+Modena,Nord,611,37,2,5,1,0,1,1,0,0,D,District heating,16.51,synthetic_omi2024
+Modena,Semicentro,509,45,2,7,1,1,0,1,1,1,D,Electric,11.31,synthetic_omi2024
+Modena,Est,613,71,3,7,0,1,0,0,0,1,A1,Autonomous (gas),8.63,synthetic_omi2024
+Modena,Est,560,60,2,0,1,0,1,1,0,1,C,Autonomous (gas),9.33,synthetic_omi2024
+Modena,Est,553,60,2,1,1,0,1,0,0,0,B,Centralised,9.22,synthetic_omi2024
+Modena,Sud,599,59,2,1,0,0,0,0,0,0,A1,Centralised,10.15,synthetic_omi2024
+Modena,Periferia,401,36,1,1,1,1,1,0,0,0,D,District heating,11.14,synthetic_omi2024
+Modena,Nord,438,33,1,1,1,0,0,0,0,1,F,Autonomous (gas),13.27,synthetic_omi2024
+Modena,Centro,548,55,2,5,1,1,0,0,1,0,E,District heating,9.96,synthetic_omi2024
+Modena,Ovest,355,44,2,5,0,0,0,0,0,0,A3,Centralised,8.07,synthetic_omi2024
+Modena,Periferia,658,69,4,1,1,0,0,0,0,0,B,Electric,9.54,synthetic_omi2024
+Modena,Semicentro,316,22,1,2,0,0,0,0,0,0,B,Autonomous (gas),14.36,synthetic_omi2024
+Modena,Nord,734,62,2,2,0,0,0,1,0,0,A3,Heat pump,11.84,synthetic_omi2024
+Modena,Nord,664,84,3,2,1,0,0,1,0,0,F,Centralised,7.9,synthetic_omi2024
+Modena,Nord,705,58,2,1,1,1,1,0,1,0,C,Heat pump,12.16,synthetic_omi2024
+Modena,Nord,1075,105,4,2,1,1,0,1,1,0,A2,Electric,10.24,synthetic_omi2024
+Modena,Est,369,24,1,2,1,0,0,0,0,1,E,Heat pump,15.38,synthetic_omi2024
+Modena,Semicentro,777,57,3,2,1,0,1,1,0,0,C,Centralised,13.63,synthetic_omi2024
+Modena,Periferia,685,72,2,2,1,1,0,0,0,0,D,Electric,9.51,synthetic_omi2024
+Modena,Periferia,377,38,1,1,0,0,0,0,1,0,B,District heating,9.92,synthetic_omi2024
+Modena,Periferia,591,51,2,6,1,0,0,1,0,1,D,Autonomous (gas),11.59,synthetic_omi2024
+Modena,Sud,458,70,3,2,0,0,0,0,1,0,E,Autonomous (gas),6.54,synthetic_omi2024
+Modena,Est,658,93,3,4,1,1,0,0,0,1,C,Autonomous (gas),7.08,synthetic_omi2024
+Modena,Centro,518,81,3,1,0,1,0,0,1,0,G,District heating,6.4,synthetic_omi2024
+Modena,Periferia,447,77,3,4,1,0,0,1,0,0,F,Autonomous (gas),5.81,synthetic_omi2024
+Modena,Sud,435,50,2,6,1,1,0,0,0,0,D,Centralised,8.7,synthetic_omi2024
+Modena,Periferia,384,42,1,1,0,0,1,0,1,0,F,Autonomous (gas),9.14,synthetic_omi2024
+Modena,Sud,314,18,1,2,1,1,0,0,0,0,E,Centralised,17.44,synthetic_omi2024
+Modena,Semicentro,555,52,2,5,1,0,0,1,0,0,B,Centralised,10.67,synthetic_omi2024
+Modena,Sud,371,18,1,3,1,1,1,1,0,0,D,Autonomous (gas),20.61,synthetic_omi2024
+Modena,Est,248,18,1,5,0,0,0,1,0,0,E,Autonomous (gas),13.78,synthetic_omi2024
+Modena,Nord,657,54,2,3,1,1,1,0,0,1,A1,Autonomous (gas),12.17,synthetic_omi2024
+Modena,Ovest,463,55,2,5,0,0,0,1,0,0,D,Centralised,8.42,synthetic_omi2024
+Modena,Est,639,73,2,3,0,1,1,1,0,0,F,Electric,8.75,synthetic_omi2024
+Modena,Ovest,427,60,2,0,1,0,0,0,0,0,F,District heating,7.12,synthetic_omi2024
+Modena,Est,649,96,3,2,0,1,0,1,0,0,C,Autonomous (gas),6.76,synthetic_omi2024
+Modena,Nord,738,67,2,6,0,0,1,1,0,1,A1,Centralised,11.01,synthetic_omi2024
+Modena,Nord,747,88,3,6,0,0,0,1,1,1,E,Heat pump,8.49,synthetic_omi2024
+Modena,Semicentro,564,43,2,1,1,0,0,1,0,1,G,Centralised,13.12,synthetic_omi2024
+Modena,Semicentro,679,100,3,2,1,0,0,0,0,0,C,Heat pump,6.79,synthetic_omi2024
+Modena,Semicentro,612,88,3,6,0,0,0,0,0,0,C,Autonomous (gas),6.95,synthetic_omi2024
+Modena,Periferia,585,60,2,1,1,0,0,0,0,0,C,Autonomous (gas),9.75,synthetic_omi2024
+Modena,Sud,743,67,1,1,1,0,0,0,0,1,A2,District heating,11.09,synthetic_omi2024
+Modena,Ovest,926,83,3,6,0,1,0,1,0,0,A3,Heat pump,11.16,synthetic_omi2024
+Modena,Sud,717,42,2,2,1,1,1,1,0,0,C,Electric,17.07,synthetic_omi2024
+Modena,Centro,381,38,1,1,0,1,0,0,1,0,E,District heating,10.03,synthetic_omi2024
+Modena,Periferia,601,94,3,1,0,0,1,1,0,0,D,Heat pump,6.39,synthetic_omi2024
+Modena,Centro,666,71,2,3,0,0,1,1,1,0,C,Electric,9.38,synthetic_omi2024
+Modena,Est,660,86,3,2,0,1,0,1,0,0,F,Heat pump,7.67,synthetic_omi2024
+Modena,Periferia,786,69,3,3,1,0,1,1,0,1,G,District heating,11.39,synthetic_omi2024
+Modena,Centro,461,25,1,0,0,1,1,0,1,0,A4,Heat pump,18.44,synthetic_omi2024
+Modena,Est,874,67,2,1,1,1,0,0,0,1,E,Autonomous (gas),13.04,synthetic_omi2024
+Modena,Sud,701,101,4,0,1,1,0,1,0,0,E,Heat pump,6.94,synthetic_omi2024
+Modena,Nord,538,66,2,1,1,0,0,1,0,0,G,Electric,8.15,synthetic_omi2024
+Modena,Nord,228,19,1,0,0,0,1,1,0,0,F,Heat pump,12.0,synthetic_omi2024
+Modena,Nord,760,110,4,1,1,0,0,1,0,1,C,District heating,6.91,synthetic_omi2024
+Modena,Sud,644,90,3,5,1,1,0,0,0,0,D,Electric,7.16,synthetic_omi2024
+Modena,Periferia,382,31,1,1,0,0,0,0,0,1,A1,Autonomous (gas),12.32,synthetic_omi2024
+Modena,Est,444,28,1,5,1,0,0,1,0,0,C,Heat pump,15.86,synthetic_omi2024
+Modena,Centro,658,53,2,2,0,1,0,1,1,1,A1,Centralised,12.42,synthetic_omi2024
+Modena,Semicentro,428,69,3,3,0,1,1,1,0,0,B,Autonomous (gas),6.2,synthetic_omi2024
+Modena,Periferia,548,49,2,7,1,1,1,1,0,0,E,Autonomous (gas),11.18,synthetic_omi2024
+Modena,Semicentro,428,56,2,2,0,1,0,1,0,0,G,Electric,7.64,synthetic_omi2024
+Modena,Sud,690,68,2,2,1,0,1,0,0,1,D,Autonomous (gas),10.15,synthetic_omi2024
+Modena,Est,561,92,3,5,0,1,0,1,0,0,F,Electric,6.1,synthetic_omi2024
+Modena,Periferia,406,47,2,2,0,1,0,1,0,0,G,District heating,8.64,synthetic_omi2024
+Modena,Nord,541,51,2,2,1,0,1,1,0,1,E,Heat pump,10.61,synthetic_omi2024
+Modena,Est,632,57,2,1,1,1,1,0,1,0,G,District heating,11.09,synthetic_omi2024
+Modena,Nord,336,28,1,3,0,1,0,0,0,0,G,Heat pump,12.0,synthetic_omi2024
+Modena,Nord,948,81,2,4,1,1,0,0,0,1,A1,District heating,11.7,synthetic_omi2024
+Modena,Ovest,633,47,2,4,0,0,1,1,0,1,B,District heating,13.47,synthetic_omi2024
+Modena,Centro,598,59,3,2,0,0,1,0,1,0,B,District heating,10.14,synthetic_omi2024
+Modena,Sud,463,60,2,5,0,0,0,1,0,0,A1,District heating,7.72,synthetic_omi2024
+Modena,Est,607,68,2,0,1,1,1,1,0,0,G,District heating,8.93,synthetic_omi2024
+Modena,Ovest,619,62,2,4,1,0,0,0,0,0,D,District heating,9.98,synthetic_omi2024
+Modena,Nord,607,79,3,4,1,1,0,0,0,0,G,Autonomous (gas),7.68,synthetic_omi2024
+Modena,Semicentro,702,104,4,4,1,0,0,1,0,1,A1,Heat pump,6.75,synthetic_omi2024
+Modena,Semicentro,486,78,3,2,1,1,0,0,0,0,D,Electric,6.23,synthetic_omi2024
+Modena,Ovest,575,57,2,4,1,0,0,1,0,0,G,Electric,10.09,synthetic_omi2024
+Modena,Ovest,552,46,2,1,1,1,0,1,0,0,E,Electric,12.0,synthetic_omi2024
+Modena,Centro,610,76,3,6,0,1,1,1,1,0,C,Centralised,8.03,synthetic_omi2024
+Modena,Nord,907,96,3,0,1,0,1,1,0,0,A4,Heat pump,9.45,synthetic_omi2024
+Modena,Centro,604,62,2,3,0,1,0,1,1,1,D,Autonomous (gas),9.74,synthetic_omi2024
+Modena,Semicentro,685,75,3,1,1,0,0,1,0,0,C,Electric,9.13,synthetic_omi2024
+Modena,Periferia,640,85,2,0,1,1,0,1,0,0,G,Autonomous (gas),7.53,synthetic_omi2024
+Modena,Periferia,750,76,2,5,1,1,0,1,0,1,E,Autonomous (gas),9.87,synthetic_omi2024
+Modena,Periferia,488,62,2,2,1,1,0,0,0,0,C,Autonomous (gas),7.87,synthetic_omi2024
+Modena,Ovest,387,56,2,3,0,1,0,1,0,0,D,District heating,6.91,synthetic_omi2024
+Modena,Ovest,548,96,4,4,0,0,0,1,0,0,E,District heating,5.71,synthetic_omi2024
+Modena,Nord,348,48,1,3,0,0,0,0,0,0,A3,Centralised,7.25,synthetic_omi2024
+Modena,Sud,446,62,2,4,1,0,0,1,0,0,F,Autonomous (gas),7.19,synthetic_omi2024
+Modena,Ovest,706,83,3,2,1,1,1,0,0,1,B,Centralised,8.51,synthetic_omi2024
+Modena,Nord,676,88,3,3,0,0,0,1,0,0,A3,Centralised,7.68,synthetic_omi2024
+Modena,Nord,601,57,2,3,0,1,0,1,1,1,E,Autonomous (gas),10.54,synthetic_omi2024
+Modena,Centro,832,86,4,5,0,1,1,1,1,0,F,Autonomous (gas),9.67,synthetic_omi2024
+Modena,Sud,382,50,1,2,0,1,0,0,0,1,E,Electric,7.64,synthetic_omi2024
+Modena,Semicentro,713,56,2,6,1,0,1,1,0,0,C,Electric,12.73,synthetic_omi2024
+Modena,Periferia,691,95,3,4,0,0,1,1,0,1,B,District heating,7.27,synthetic_omi2024
+Modena,Nord,864,86,3,2,1,1,0,1,0,0,E,Heat pump,10.05,synthetic_omi2024
+Modena,Semicentro,833,101,4,2,1,0,0,1,0,0,D,Autonomous (gas),8.25,synthetic_omi2024
+Modena,Ovest,513,47,2,4,1,0,0,0,0,0,E,Autonomous (gas),10.91,synthetic_omi2024
+Modena,Est,572,81,3,5,1,1,0,0,0,0,C,Centralised,7.06,synthetic_omi2024
+Modena,Sud,518,44,2,2,1,1,0,0,0,0,E,Heat pump,11.77,synthetic_omi2024
+Modena,Semicentro,261,18,1,3,0,0,0,0,0,0,F,Autonomous (gas),14.5,synthetic_omi2024
+Modena,Periferia,679,89,3,7,1,1,0,0,0,0,C,Autonomous (gas),7.63,synthetic_omi2024
+Modena,Periferia,876,87,3,0,1,1,0,1,0,1,C,Electric,10.07,synthetic_omi2024
+Modena,Centro,374,24,1,6,1,0,0,0,1,0,F,District heating,15.58,synthetic_omi2024
+Modena,Periferia,483,47,2,4,1,0,1,0,0,0,E,Centralised,10.28,synthetic_omi2024
+Modena,Centro,863,80,3,3,1,1,0,0,1,0,A4,Autonomous (gas),10.79,synthetic_omi2024
+Modena,Semicentro,481,47,2,3,0,0,0,1,0,0,A1,District heating,10.23,synthetic_omi2024
+Modena,Ovest,515,43,2,3,1,0,1,1,0,1,D,District heating,11.98,synthetic_omi2024
+Modena,Periferia,576,55,2,1,1,1,0,0,0,1,E,District heating,10.47,synthetic_omi2024
+Modena,Centro,538,86,3,1,0,0,0,1,1,0,C,District heating,6.26,synthetic_omi2024
+Modena,Periferia,802,97,4,7,0,1,0,1,1,0,D,Autonomous (gas),8.27,synthetic_omi2024
+Modena,Centro,429,44,2,3,1,1,0,0,1,0,E,Electric,9.75,synthetic_omi2024
+Modena,Nord,686,101,3,2,1,1,1,0,1,0,G,Electric,6.79,synthetic_omi2024
+Modena,Ovest,1053,99,3,5,1,0,0,0,0,0,A1,Electric,10.64,synthetic_omi2024
+Modena,Centro,764,73,2,2,1,1,0,1,1,0,A2,Electric,10.47,synthetic_omi2024
+Modena,Est,483,37,2,1,1,0,0,0,0,0,C,District heating,13.05,synthetic_omi2024
+Modena,Nord,686,40,2,4,1,0,1,1,0,0,C,District heating,17.15,synthetic_omi2024
+Modena,Periferia,829,107,4,3,0,0,0,1,0,1,B,Autonomous (gas),7.75,synthetic_omi2024
+Modena,Est,501,40,1,1,1,1,0,0,0,0,G,Electric,12.53,synthetic_omi2024
+Modena,Est,623,63,2,3,0,0,1,1,0,0,B,Centralised,9.89,synthetic_omi2024
+Modena,Periferia,570,43,1,3,1,0,1,0,0,1,E,Centralised,13.26,synthetic_omi2024
+Modena,Sud,581,64,2,4,0,0,0,1,1,0,E,District heating,9.08,synthetic_omi2024
+Modena,Sud,466,27,2,2,1,1,1,0,0,0,D,Heat pump,17.26,synthetic_omi2024
+Modena,Ovest,443,32,1,4,0,0,0,1,1,0,E,Electric,13.84,synthetic_omi2024
+Modena,Centro,620,59,2,3,0,0,1,0,1,0,D,Electric,10.51,synthetic_omi2024
+Modena,Sud,673,58,3,2,1,0,0,1,0,0,A1,District heating,11.6,synthetic_omi2024
+Modena,Nord,447,56,2,2,0,1,0,0,0,0,C,Electric,7.98,synthetic_omi2024
+Modena,Centro,517,66,2,1,0,0,0,0,1,0,D,Electric,7.83,synthetic_omi2024
+Modena,Ovest,407,24,1,3,1,1,1,1,1,1,D,District heating,16.96,synthetic_omi2024
+Modena,Ovest,602,52,2,5,0,0,0,1,0,1,D,Autonomous (gas),11.58,synthetic_omi2024
+Modena,Semicentro,584,68,2,3,1,1,0,0,0,0,C,Autonomous (gas),8.59,synthetic_omi2024
+Reggio Emilia,Est,310,25,1,1,1,0,0,0,0,0,E,Heat pump,12.4,synthetic_omi2024
+Reggio Emilia,Nord,694,49,3,5,1,1,0,1,1,1,C,Autonomous (gas),14.16,synthetic_omi2024
+Reggio Emilia,Sud,643,95,3,3,1,0,0,1,0,0,C,Centralised,6.77,synthetic_omi2024
+Reggio Emilia,Nord,488,71,2,1,0,1,0,0,1,1,C,Autonomous (gas),6.87,synthetic_omi2024
+Reggio Emilia,Nord,691,117,4,0,0,0,0,0,0,0,D,Electric,5.91,synthetic_omi2024
+Reggio Emilia,Sud,778,105,5,5,0,1,0,1,0,1,A2,Autonomous (gas),7.41,synthetic_omi2024
+Reggio Emilia,Ovest,653,72,3,1,1,0,1,1,0,0,F,Electric,9.07,synthetic_omi2024
+Reggio Emilia,Nord,309,18,1,3,1,0,1,1,0,1,E,District heating,17.17,synthetic_omi2024
+Reggio Emilia,Est,557,51,2,2,1,1,0,0,0,1,A4,District heating,10.92,synthetic_omi2024
+Reggio Emilia,Semicentro,436,64,3,2,0,0,0,1,0,0,D,Electric,6.81,synthetic_omi2024
+Reggio Emilia,Periferia,454,52,2,5,0,0,1,1,0,1,D,Electric,8.73,synthetic_omi2024
+Reggio Emilia,Centro,829,94,3,5,0,1,0,1,1,0,C,District heating,8.82,synthetic_omi2024
+Reggio Emilia,Centro,901,79,3,2,1,1,0,1,1,1,F,Heat pump,11.41,synthetic_omi2024
+Reggio Emilia,Semicentro,441,90,3,3,0,0,0,0,0,0,C,Heat pump,4.9,synthetic_omi2024
+Reggio Emilia,Periferia,617,71,2,4,0,0,1,0,0,0,A1,Centralised,8.69,synthetic_omi2024
+Reggio Emilia,Nord,271,39,1,1,0,0,0,1,0,0,G,Heat pump,6.95,synthetic_omi2024
+Reggio Emilia,Semicentro,377,56,1,0,1,0,0,1,0,1,C,Electric,6.73,synthetic_omi2024
+Reggio Emilia,Nord,676,119,5,1,1,0,0,0,0,0,D,Centralised,5.68,synthetic_omi2024
+Reggio Emilia,Periferia,724,110,5,5,1,1,1,0,0,0,G,Autonomous (gas),6.58,synthetic_omi2024
+Reggio Emilia,Semicentro,537,34,1,6,1,0,1,1,0,0,A1,Autonomous (gas),15.79,synthetic_omi2024
+Reggio Emilia,Semicentro,491,56,2,1,1,1,0,0,0,0,A2,Heat pump,8.77,synthetic_omi2024
+Reggio Emilia,Sud,362,41,1,7,0,1,0,0,0,1,E,Heat pump,8.83,synthetic_omi2024
+Reggio Emilia,Sud,558,92,2,0,1,0,0,0,0,1,E,Electric,6.07,synthetic_omi2024
+Reggio Emilia,Sud,371,102,4,2,0,1,0,0,0,0,E,Heat pump,3.64,synthetic_omi2024
+Reggio Emilia,Semicentro,495,42,1,0,0,0,0,1,0,0,C,Centralised,11.79,synthetic_omi2024
+Reggio Emilia,Est,422,84,3,1,1,0,1,0,0,0,G,Electric,5.02,synthetic_omi2024
+Reggio Emilia,Semicentro,565,80,3,3,0,0,0,0,0,0,C,Heat pump,7.06,synthetic_omi2024
+Reggio Emilia,Semicentro,573,66,2,2,1,1,0,0,0,0,D,District heating,8.68,synthetic_omi2024
+Reggio Emilia,Ovest,595,69,2,1,0,1,1,1,0,1,C,Centralised,8.62,synthetic_omi2024
+Reggio Emilia,Est,625,66,3,2,1,0,0,1,0,0,A4,Electric,9.47,synthetic_omi2024
+Reggio Emilia,Ovest,700,110,3,5,0,0,0,1,0,1,C,Electric,6.36,synthetic_omi2024
+Reggio Emilia,Sud,437,78,3,2,0,1,1,0,1,0,G,Electric,5.6,synthetic_omi2024
+Reggio Emilia,Est,298,43,2,1,0,0,0,0,0,0,E,Electric,6.93,synthetic_omi2024
+Reggio Emilia,Ovest,490,38,1,2,1,1,0,0,0,0,C,Autonomous (gas),12.89,synthetic_omi2024
+Reggio Emilia,Nord,969,105,4,1,1,1,0,1,0,1,A2,Electric,9.23,synthetic_omi2024
+Reggio Emilia,Sud,475,107,4,0,0,0,0,0,0,0,E,District heating,4.44,synthetic_omi2024
+Reggio Emilia,Periferia,664,76,3,1,1,0,0,0,0,0,D,Electric,8.74,synthetic_omi2024
+Reggio Emilia,Centro,544,75,3,2,1,0,0,0,1,0,G,Electric,7.25,synthetic_omi2024
+Reggio Emilia,Periferia,498,54,1,3,1,1,0,1,1,0,C,Heat pump,9.22,synthetic_omi2024
+Reggio Emilia,Est,609,67,3,1,1,0,1,0,0,0,B,District heating,9.09,synthetic_omi2024
+Reggio Emilia,Centro,788,73,2,3,1,1,1,1,1,0,C,Heat pump,10.79,synthetic_omi2024
+Reggio Emilia,Periferia,594,69,3,6,0,0,0,1,0,0,C,District heating,8.61,synthetic_omi2024
+Reggio Emilia,Nord,561,60,3,4,1,0,0,1,0,0,C,Autonomous (gas),9.35,synthetic_omi2024
+Reggio Emilia,Semicentro,410,75,2,1,0,0,0,0,0,0,E,Heat pump,5.47,synthetic_omi2024
+Reggio Emilia,Est,801,121,5,2,1,1,0,0,0,1,D,Centralised,6.62,synthetic_omi2024
+Reggio Emilia,Periferia,424,35,1,2,1,0,0,0,0,1,B,Electric,12.11,synthetic_omi2024
+Reggio Emilia,Est,820,94,4,6,1,1,1,0,0,1,C,District heating,8.72,synthetic_omi2024
+Reggio Emilia,Centro,611,31,2,6,1,1,1,0,1,0,C,Centralised,19.71,synthetic_omi2024
+Reggio Emilia,Nord,573,43,2,5,1,1,1,1,1,0,A4,Autonomous (gas),13.33,synthetic_omi2024
+Reggio Emilia,Sud,698,62,2,1,1,0,1,0,1,0,A3,Centralised,11.26,synthetic_omi2024
+Reggio Emilia,Periferia,764,119,4,1,1,0,0,1,0,1,D,District heating,6.42,synthetic_omi2024
+Reggio Emilia,Centro,753,95,3,7,1,0,0,1,1,0,D,Autonomous (gas),7.93,synthetic_omi2024
+Reggio Emilia,Nord,535,63,2,4,0,1,0,1,0,0,B,Centralised,8.49,synthetic_omi2024
+Reggio Emilia,Sud,478,60,3,3,0,0,0,0,0,0,A4,District heating,7.97,synthetic_omi2024
+Reggio Emilia,Semicentro,288,18,1,2,0,1,1,0,0,1,B,District heating,16.0,synthetic_omi2024
+Reggio Emilia,Semicentro,779,87,2,1,1,0,1,1,0,0,A3,Autonomous (gas),8.95,synthetic_omi2024
+Reggio Emilia,Sud,571,62,3,4,1,0,1,1,0,0,G,Heat pump,9.21,synthetic_omi2024
+Reggio Emilia,Semicentro,483,77,3,2,0,0,0,1,0,0,C,Centralised,6.27,synthetic_omi2024
+Reggio Emilia,Est,391,43,2,1,1,0,0,1,0,0,F,Centralised,9.09,synthetic_omi2024
+Reggio Emilia,Sud,561,73,3,5,0,0,0,0,0,0,A2,Autonomous (gas),7.68,synthetic_omi2024
+Reggio Emilia,Semicentro,717,79,2,6,1,1,0,1,0,0,C,Autonomous (gas),9.08,synthetic_omi2024
+Reggio Emilia,Centro,367,18,1,1,1,1,1,0,1,0,E,Heat pump,20.39,synthetic_omi2024
+Reggio Emilia,Nord,746,77,3,1,0,0,1,0,0,0,A3,District heating,9.69,synthetic_omi2024
+Reggio Emilia,Semicentro,438,36,2,6,1,1,0,1,0,0,D,District heating,12.17,synthetic_omi2024
+Reggio Emilia,Nord,497,93,4,3,0,0,0,1,0,0,E,Centralised,5.34,synthetic_omi2024
+Reggio Emilia,Nord,539,69,2,2,1,0,0,1,0,0,G,Electric,7.81,synthetic_omi2024
+Reggio Emilia,Ovest,377,40,1,5,0,1,0,0,0,0,F,Heat pump,9.43,synthetic_omi2024
+Reggio Emilia,Est,448,46,3,2,1,0,0,0,0,0,F,Centralised,9.74,synthetic_omi2024
+Reggio Emilia,Centro,618,81,3,1,0,0,0,0,1,0,F,Autonomous (gas),7.63,synthetic_omi2024
+Reggio Emilia,Semicentro,569,94,4,4,0,0,0,1,0,0,A3,Autonomous (gas),6.05,synthetic_omi2024
+Reggio Emilia,Centro,916,91,3,0,1,1,0,0,1,0,B,District heating,10.07,synthetic_omi2024
+Reggio Emilia,Nord,619,104,3,6,1,1,0,0,0,0,D,Autonomous (gas),5.95,synthetic_omi2024
+Reggio Emilia,Ovest,558,54,2,1,1,1,1,1,0,0,A3,Centralised,10.33,synthetic_omi2024
+Reggio Emilia,Centro,550,68,2,2,0,1,0,0,1,1,A3,Autonomous (gas),8.09,synthetic_omi2024
+Reggio Emilia,Sud,776,93,3,3,1,0,1,1,0,0,A4,District heating,8.34,synthetic_omi2024
+Reggio Emilia,Est,552,65,3,2,0,1,0,0,0,1,D,Electric,8.49,synthetic_omi2024
+Reggio Emilia,Nord,543,52,2,5,1,1,0,1,1,0,D,Heat pump,10.44,synthetic_omi2024
+Reggio Emilia,Sud,256,18,1,3,0,1,1,1,0,1,D,Electric,14.22,synthetic_omi2024
+Reggio Emilia,Semicentro,547,87,3,2,1,0,0,1,0,0,C,Heat pump,6.29,synthetic_omi2024
+Reggio Emilia,Semicentro,377,34,1,1,0,1,1,0,0,0,A3,Heat pump,11.09,synthetic_omi2024
+Reggio Emilia,Nord,306,76,3,2,0,0,0,0,0,0,G,Electric,4.03,synthetic_omi2024
+Reggio Emilia,Ovest,491,72,3,4,1,1,1,1,0,1,F,Autonomous (gas),6.82,synthetic_omi2024
+Reggio Emilia,Est,553,99,3,2,0,0,0,1,0,0,E,Heat pump,5.59,synthetic_omi2024
+Reggio Emilia,Periferia,906,119,4,2,1,0,1,1,0,0,D,Centralised,7.61,synthetic_omi2024
+Reggio Emilia,Sud,593,47,2,3,1,0,1,1,0,1,A1,Heat pump,12.62,synthetic_omi2024
+Reggio Emilia,Periferia,852,100,4,2,1,1,1,0,0,0,A4,Centralised,8.52,synthetic_omi2024
+Reggio Emilia,Sud,330,48,1,0,1,0,0,1,0,0,E,Electric,6.88,synthetic_omi2024
+Reggio Emilia,Semicentro,558,79,2,5,0,0,1,1,0,0,E,Centralised,7.06,synthetic_omi2024
+Reggio Emilia,Est,320,18,1,1,1,1,0,0,0,0,D,Electric,17.78,synthetic_omi2024
+Reggio Emilia,Sud,541,59,2,1,1,0,1,1,0,0,D,District heating,9.17,synthetic_omi2024
+Reggio Emilia,Nord,583,75,2,1,1,0,1,0,1,0,D,Electric,7.77,synthetic_omi2024
+Reggio Emilia,Sud,682,100,4,1,1,0,0,0,0,0,D,Electric,6.82,synthetic_omi2024
+Reggio Emilia,Sud,758,68,2,4,1,1,1,1,0,0,C,Heat pump,11.15,synthetic_omi2024
+Reggio Emilia,Sud,568,73,2,2,1,0,1,1,0,0,C,Electric,7.78,synthetic_omi2024
+Reggio Emilia,Sud,368,37,1,4,1,0,0,1,0,0,E,Heat pump,9.95,synthetic_omi2024
+Reggio Emilia,Nord,326,18,1,3,1,1,1,0,1,0,D,Electric,18.11,synthetic_omi2024
+Reggio Emilia,Ovest,472,46,2,2,0,1,1,1,0,1,B,Heat pump,10.26,synthetic_omi2024
+Reggio Emilia,Nord,399,64,2,6,0,0,1,1,0,1,F,Electric,6.23,synthetic_omi2024
+Reggio Emilia,Semicentro,531,58,2,7,1,0,0,1,1,0,D,Autonomous (gas),9.16,synthetic_omi2024
+Reggio Emilia,Est,714,97,3,1,0,1,0,1,0,0,D,Electric,7.36,synthetic_omi2024
+Reggio Emilia,Ovest,695,97,4,0,1,0,0,1,0,0,C,District heating,7.16,synthetic_omi2024
+Reggio Emilia,Nord,474,32,1,3,1,1,0,1,0,0,A4,Heat pump,14.81,synthetic_omi2024
+Reggio Emilia,Sud,432,43,1,1,0,1,0,0,0,0,A4,Autonomous (gas),10.05,synthetic_omi2024
+Reggio Emilia,Semicentro,363,33,2,2,0,1,0,0,0,0,F,District heating,11.0,synthetic_omi2024
+Reggio Emilia,Nord,587,64,2,5,1,1,1,1,0,0,F,Autonomous (gas),9.17,synthetic_omi2024
+Reggio Emilia,Nord,369,40,1,3,1,0,0,1,0,1,F,District heating,9.22,synthetic_omi2024
+Reggio Emilia,Nord,395,49,2,1,0,1,1,0,0,1,F,District heating,8.06,synthetic_omi2024
+Reggio Emilia,Sud,521,62,2,6,1,1,0,1,0,0,B,Centralised,8.4,synthetic_omi2024
+Reggio Emilia,Sud,490,75,3,6,0,1,0,1,0,1,E,District heating,6.53,synthetic_omi2024
+Reggio Emilia,Nord,490,71,2,4,1,1,0,0,1,0,F,District heating,6.9,synthetic_omi2024
+Reggio Emilia,Est,414,91,3,0,0,1,0,0,0,0,E,Heat pump,4.55,synthetic_omi2024
+Reggio Emilia,Sud,505,63,2,2,0,1,1,0,0,0,C,Centralised,8.02,synthetic_omi2024
+Reggio Emilia,Ovest,531,66,3,2,0,1,0,1,1,0,D,Autonomous (gas),8.05,synthetic_omi2024
+Reggio Emilia,Ovest,681,89,3,2,1,0,0,0,0,0,A2,Autonomous (gas),7.65,synthetic_omi2024
+Reggio Emilia,Est,800,58,2,4,1,1,1,1,0,1,D,District heating,13.79,synthetic_omi2024
+Reggio Emilia,Sud,570,85,3,2,0,1,1,1,0,0,C,District heating,6.71,synthetic_omi2024
+Reggio Emilia,Est,894,109,4,2,1,1,0,1,1,0,F,Centralised,8.2,synthetic_omi2024
+Reggio Emilia,Periferia,382,32,1,3,1,1,0,1,0,0,A4,Heat pump,11.94,synthetic_omi2024
+Reggio Emilia,Nord,566,93,3,2,1,1,0,1,0,0,F,Electric,6.09,synthetic_omi2024
+Reggio Emilia,Ovest,582,81,3,3,0,1,0,1,0,1,E,Centralised,7.19,synthetic_omi2024
+Reggio Emilia,Semicentro,549,59,1,1,1,1,0,0,0,0,B,Autonomous (gas),9.31,synthetic_omi2024
+Reggio Emilia,Nord,668,79,2,4,0,0,1,1,0,0,A2,Heat pump,8.46,synthetic_omi2024
+Reggio Emilia,Sud,746,90,4,7,0,0,0,1,0,1,A2,Heat pump,8.29,synthetic_omi2024
+Reggio Emilia,Nord,410,34,1,5,1,1,0,1,0,0,D,Heat pump,12.06,synthetic_omi2024
+Reggio Emilia,Centro,489,53,1,5,0,1,0,1,1,0,E,Electric,9.23,synthetic_omi2024
+Reggio Emilia,Nord,509,78,3,1,1,0,0,0,0,0,E,Heat pump,6.53,synthetic_omi2024
+Reggio Emilia,Nord,558,122,5,1,0,0,0,1,0,1,F,District heating,4.57,synthetic_omi2024
+Reggio Emilia,Sud,484,62,3,3,1,0,0,1,0,0,F,Heat pump,7.81,synthetic_omi2024
+Reggio Emilia,Nord,535,69,3,1,1,1,1,0,0,1,C,Autonomous (gas),7.75,synthetic_omi2024
+Reggio Emilia,Nord,441,77,3,3,0,1,0,1,0,0,E,Autonomous (gas),5.73,synthetic_omi2024
+Reggio Emilia,Est,607,58,2,3,0,1,1,0,0,0,B,Electric,10.47,synthetic_omi2024
+Reggio Emilia,Centro,588,72,3,1,0,0,0,0,1,1,F,Electric,8.17,synthetic_omi2024
+Reggio Emilia,Sud,826,102,4,2,1,0,1,1,0,0,A1,Centralised,8.1,synthetic_omi2024
+Reggio Emilia,Centro,272,18,1,1,1,0,0,1,1,0,C,District heating,15.11,synthetic_omi2024
+Reggio Emilia,Sud,630,116,4,2,1,1,1,1,0,0,D,Heat pump,5.43,synthetic_omi2024
+Reggio Emilia,Semicentro,511,86,2,4,0,1,0,1,0,0,D,District heating,5.94,synthetic_omi2024
+Reggio Emilia,Periferia,232,18,1,6,0,1,0,0,0,0,F,Electric,12.89,synthetic_omi2024
+Reggio Emilia,Est,646,77,2,7,1,1,0,1,0,0,D,Heat pump,8.39,synthetic_omi2024
+Reggio Emilia,Centro,432,33,1,2,1,1,1,1,1,0,E,District heating,13.09,synthetic_omi2024
+Reggio Emilia,Sud,528,83,3,4,1,0,0,1,0,0,A2,Autonomous (gas),6.36,synthetic_omi2024
+Piacenza,Semicentro,295,44,2,0,0,1,0,0,0,0,E,Heat pump,6.7,synthetic_omi2024
+Piacenza,Est,382,54,2,2,0,0,0,0,0,0,B,Autonomous (gas),7.07,synthetic_omi2024
+Piacenza,Semicentro,517,126,4,3,0,1,0,1,0,0,G,Centralised,4.1,synthetic_omi2024
+Piacenza,Nord,474,61,2,4,0,0,1,0,0,0,F,District heating,7.77,synthetic_omi2024
+Piacenza,Ovest,601,111,4,1,1,0,0,1,0,0,E,Electric,5.41,synthetic_omi2024
+Piacenza,Semicentro,363,18,1,2,1,1,0,0,0,0,A2,Electric,20.17,synthetic_omi2024
+Piacenza,Periferia,432,69,2,6,1,0,0,1,0,0,G,District heating,6.26,synthetic_omi2024
+Piacenza,Centro,622,77,3,3,1,0,0,0,1,0,A1,Heat pump,8.08,synthetic_omi2024
+Piacenza,Nord,574,67,3,3,1,0,1,1,0,1,B,Centralised,8.57,synthetic_omi2024
+Piacenza,Periferia,525,75,2,3,0,0,0,0,0,1,D,Autonomous (gas),7.0,synthetic_omi2024
+Piacenza,Sud,733,95,3,3,1,1,0,1,0,0,A2,Autonomous (gas),7.72,synthetic_omi2024
+Piacenza,Nord,584,78,2,6,0,0,1,1,0,0,C,Electric,7.49,synthetic_omi2024
+Piacenza,Semicentro,281,39,2,1,0,0,0,0,0,0,F,Heat pump,7.21,synthetic_omi2024
+Piacenza,Periferia,534,66,2,2,0,1,1,0,0,0,A2,District heating,8.09,synthetic_omi2024
+Piacenza,Semicentro,508,59,2,1,0,0,1,1,0,0,G,Centralised,8.61,synthetic_omi2024
+Piacenza,Sud,197,20,1,6,0,0,0,1,0,0,G,Heat pump,9.85,synthetic_omi2024
+Piacenza,Centro,701,92,3,2,1,1,0,1,1,0,D,District heating,7.62,synthetic_omi2024
+Piacenza,Periferia,650,106,4,2,1,0,0,0,0,0,E,Autonomous (gas),6.13,synthetic_omi2024
+Piacenza,Periferia,484,85,3,4,1,1,0,1,0,0,D,Centralised,5.69,synthetic_omi2024
+Piacenza,Est,410,49,2,7,0,0,0,1,1,0,G,District heating,8.37,synthetic_omi2024
+Piacenza,Ovest,500,62,3,5,1,0,0,1,0,0,E,Centralised,8.06,synthetic_omi2024
+Piacenza,Semicentro,397,49,2,2,1,1,0,0,0,0,E,Centralised,8.1,synthetic_omi2024
+Piacenza,Semicentro,421,63,1,1,1,0,0,1,0,0,F,Autonomous (gas),6.68,synthetic_omi2024
+Piacenza,Ovest,413,66,3,1,0,0,0,0,0,0,F,Centralised,6.26,synthetic_omi2024
+Piacenza,Nord,522,47,2,4,1,1,0,0,1,0,A2,Heat pump,11.11,synthetic_omi2024
+Piacenza,Centro,688,70,3,0,1,1,0,1,1,0,B,District heating,9.83,synthetic_omi2024
+Piacenza,Semicentro,671,68,3,3,1,0,0,1,0,0,B,District heating,9.87,synthetic_omi2024
+Piacenza,Centro,691,112,4,2,0,1,0,1,1,1,E,Centralised,6.17,synthetic_omi2024
+Piacenza,Ovest,398,80,3,4,0,0,0,1,0,0,G,Autonomous (gas),4.97,synthetic_omi2024
+Piacenza,Nord,803,99,4,2,1,0,1,1,0,0,A3,Heat pump,8.11,synthetic_omi2024
+Piacenza,Nord,433,83,3,3,0,0,1,0,0,0,E,District heating,5.22,synthetic_omi2024
+Piacenza,Periferia,463,82,3,5,0,0,1,1,0,0,C,District heating,5.65,synthetic_omi2024
+Piacenza,Semicentro,461,62,2,1,1,0,1,0,0,1,F,District heating,7.44,synthetic_omi2024
+Piacenza,Centro,534,65,2,6,1,0,0,1,1,0,C,Centralised,8.22,synthetic_omi2024
+Piacenza,Ovest,738,69,3,1,1,0,1,0,0,1,D,Heat pump,10.7,synthetic_omi2024
+Piacenza,Periferia,354,61,2,1,0,0,1,0,0,0,F,Autonomous (gas),5.8,synthetic_omi2024
+Piacenza,Centro,495,57,2,2,0,1,1,0,1,0,D,Centralised,8.68,synthetic_omi2024
+Piacenza,Ovest,545,68,3,2,1,1,0,0,0,0,D,District heating,8.01,synthetic_omi2024
+Piacenza,Periferia,301,18,1,6,0,1,0,0,0,0,D,District heating,16.72,synthetic_omi2024
+Piacenza,Sud,408,29,1,1,1,0,0,0,0,1,D,Electric,14.07,synthetic_omi2024
+Piacenza,Est,521,76,2,1,1,0,0,0,0,0,C,Centralised,6.86,synthetic_omi2024
+Piacenza,Centro,404,53,2,1,1,0,0,1,1,0,A4,Electric,7.62,synthetic_omi2024
+Piacenza,Periferia,673,63,2,7,1,1,0,1,0,0,D,Centralised,10.68,synthetic_omi2024
+Piacenza,Semicentro,311,21,1,0,1,0,1,0,0,0,A1,Centralised,14.81,synthetic_omi2024
+Piacenza,Ovest,971,118,4,4,1,1,0,1,0,1,C,Electric,8.23,synthetic_omi2024
+Piacenza,Nord,369,23,1,1,0,1,1,0,0,0,C,Electric,16.04,synthetic_omi2024
+Piacenza,Est,531,69,3,3,0,0,0,1,0,0,B,Autonomous (gas),7.7,synthetic_omi2024
+Piacenza,Ovest,661,80,3,3,1,1,0,1,1,1,D,Electric,8.26,synthetic_omi2024
+Piacenza,Sud,495,54,2,2,0,1,1,0,0,0,C,Autonomous (gas),9.17,synthetic_omi2024
+Piacenza,Semicentro,480,60,3,3,0,1,1,1,0,1,D,Centralised,8.0,synthetic_omi2024
+Piacenza,Periferia,409,54,2,1,0,0,1,0,0,0,E,District heating,7.57,synthetic_omi2024
+Piacenza,Centro,1116,127,5,3,1,1,1,1,1,0,A3,Autonomous (gas),8.79,synthetic_omi2024
+Piacenza,Sud,522,75,2,5,1,0,1,1,0,0,G,District heating,6.96,synthetic_omi2024
+Piacenza,Semicentro,704,107,4,2,1,0,0,0,0,0,A2,Heat pump,6.58,synthetic_omi2024
+Piacenza,Ovest,659,89,3,7,1,0,0,1,0,0,C,Heat pump,7.4,synthetic_omi2024
+Piacenza,Periferia,247,18,1,4,0,0,0,1,0,0,B,Electric,13.72,synthetic_omi2024
+Piacenza,Ovest,430,66,2,2,1,0,1,0,0,0,C,Centralised,6.52,synthetic_omi2024
+Piacenza,Ovest,450,67,2,7,1,1,0,1,0,0,G,Electric,6.72,synthetic_omi2024
+Piacenza,Semicentro,683,124,4,7,0,1,0,0,0,0,C,Autonomous (gas),5.51,synthetic_omi2024
+Piacenza,Ovest,584,95,3,3,1,1,0,1,1,0,F,Autonomous (gas),6.15,synthetic_omi2024
+Piacenza,Semicentro,557,109,4,1,1,0,0,0,0,0,F,Autonomous (gas),5.11,synthetic_omi2024
+Piacenza,Sud,348,64,3,3,0,0,0,0,0,0,B,Electric,5.44,synthetic_omi2024
+Piacenza,Ovest,453,44,1,1,1,1,0,0,1,0,A1,Heat pump,10.3,synthetic_omi2024
+Piacenza,Periferia,528,88,3,7,0,1,0,1,0,1,F,Centralised,6.0,synthetic_omi2024
+Piacenza,Periferia,407,53,2,0,0,1,0,1,0,1,D,District heating,7.68,synthetic_omi2024
+Piacenza,Nord,281,24,1,5,0,0,0,1,0,0,D,District heating,11.71,synthetic_omi2024
+Piacenza,Centro,473,40,2,0,1,0,1,1,1,0,E,District heating,11.82,synthetic_omi2024
+Piacenza,Sud,556,67,3,4,1,1,0,1,1,1,D,Centralised,8.3,synthetic_omi2024
+Piacenza,Periferia,571,54,2,2,1,1,0,0,0,0,B,District heating,10.57,synthetic_omi2024
+Piacenza,Ovest,498,40,2,1,1,0,1,0,0,0,A2,Heat pump,12.45,synthetic_omi2024
+Piacenza,Centro,384,26,1,2,1,0,0,1,1,1,D,Heat pump,14.77,synthetic_omi2024
+Piacenza,Centro,548,74,3,3,1,0,0,1,1,0,E,District heating,7.41,synthetic_omi2024
+Piacenza,Est,437,68,2,2,0,1,1,1,0,1,A1,Electric,6.43,synthetic_omi2024
+Piacenza,Centro,556,71,2,1,0,1,0,0,1,0,A4,District heating,7.83,synthetic_omi2024
+Piacenza,Sud,610,80,3,1,0,1,1,0,0,1,E,Heat pump,7.62,synthetic_omi2024
+Piacenza,Semicentro,511,87,3,5,0,1,0,0,0,0,D,Centralised,5.87,synthetic_omi2024
+Piacenza,Nord,418,54,3,3,0,1,1,1,0,1,B,Centralised,7.74,synthetic_omi2024
+Piacenza,Sud,528,75,2,3,1,1,0,1,0,0,B,Heat pump,7.04,synthetic_omi2024
+Piacenza,Sud,492,95,4,1,1,1,1,0,1,0,E,Centralised,5.18,synthetic_omi2024
+Piacenza,Sud,798,123,5,5,1,1,0,1,1,0,F,Autonomous (gas),6.49,synthetic_omi2024
+Piacenza,Est,390,52,2,1,1,1,1,0,0,0,E,Centralised,7.5,synthetic_omi2024
+Piacenza,Sud,493,59,2,6,1,0,0,1,0,0,B,District heating,8.36,synthetic_omi2024
+Piacenza,Centro,676,83,3,1,1,0,0,1,1,0,F,Centralised,8.14,synthetic_omi2024
+Piacenza,Nord,291,34,1,6,1,0,0,1,0,0,E,Electric,8.56,synthetic_omi2024
+Piacenza,Periferia,814,98,4,5,1,0,1,0,1,0,F,Heat pump,8.31,synthetic_omi2024
+Piacenza,Semicentro,698,97,3,3,0,0,1,1,0,0,D,Autonomous (gas),7.2,synthetic_omi2024
+Piacenza,Nord,496,66,3,0,0,1,0,1,0,0,B,District heating,7.52,synthetic_omi2024
+Piacenza,Est,629,92,3,2,1,1,0,0,0,0,C,Electric,6.84,synthetic_omi2024
+Piacenza,Nord,563,75,3,2,1,1,0,0,0,0,C,Electric,7.51,synthetic_omi2024
+Piacenza,Nord,308,18,1,3,1,1,1,1,0,0,C,Centralised,17.11,synthetic_omi2024
+Piacenza,Semicentro,505,46,1,1,1,0,1,0,0,0,B,Autonomous (gas),10.98,synthetic_omi2024
+Piacenza,Centro,433,57,1,0,1,0,0,1,1,0,D,Centralised,7.6,synthetic_omi2024
+Piacenza,Sud,466,55,2,2,1,1,0,0,0,1,G,Centralised,8.47,synthetic_omi2024
+Piacenza,Nord,583,83,2,1,0,0,0,0,1,0,E,Heat pump,7.02,synthetic_omi2024
+Piacenza,Semicentro,536,84,3,0,1,0,1,1,0,0,E,District heating,6.38,synthetic_omi2024
+Piacenza,Nord,495,50,1,4,0,1,0,1,0,1,B,Centralised,9.9,synthetic_omi2024
+Piacenza,Nord,470,57,2,1,0,0,1,1,0,1,C,Electric,8.25,synthetic_omi2024
+Piacenza,Nord,573,77,3,2,1,0,0,0,0,0,A1,Autonomous (gas),7.44,synthetic_omi2024
+Piacenza,Ovest,421,29,1,0,1,0,0,0,0,1,B,Autonomous (gas),14.52,synthetic_omi2024
+Piacenza,Nord,723,118,5,1,1,0,1,0,0,0,E,Autonomous (gas),6.13,synthetic_omi2024
+Piacenza,Nord,904,92,3,7,1,1,1,1,0,1,A3,Heat pump,9.83,synthetic_omi2024
+Piacenza,Ovest,840,103,4,4,0,1,1,1,0,0,A1,Centralised,8.16,synthetic_omi2024
+Piacenza,Centro,494,58,2,3,1,1,0,1,1,0,C,Autonomous (gas),8.52,synthetic_omi2024
+Piacenza,Est,661,77,2,1,1,0,1,1,0,0,C,Autonomous (gas),8.58,synthetic_omi2024
+Piacenza,Semicentro,632,80,3,3,1,0,0,0,0,1,E,Heat pump,7.9,synthetic_omi2024
+Piacenza,Ovest,383,45,1,4,0,1,0,1,0,1,F,Autonomous (gas),8.51,synthetic_omi2024
+Piacenza,Periferia,358,49,2,2,0,0,1,1,0,0,E,District heating,7.31,synthetic_omi2024
+Piacenza,Periferia,443,34,1,6,1,0,1,1,1,1,E,Heat pump,13.03,synthetic_omi2024
+Piacenza,Sud,658,87,3,1,0,1,0,1,0,0,D,Centralised,7.56,synthetic_omi2024
+Piacenza,Sud,542,68,2,1,1,0,0,1,0,1,E,Electric,7.97,synthetic_omi2024
+Piacenza,Ovest,521,65,2,4,0,0,1,1,0,0,A4,Electric,8.02,synthetic_omi2024
+Piacenza,Est,501,46,1,3,1,0,0,0,0,0,A1,District heating,10.89,synthetic_omi2024
+Piacenza,Nord,602,100,4,3,0,0,1,0,0,1,A1,Centralised,6.02,synthetic_omi2024
+Piacenza,Sud,560,55,2,5,0,1,0,0,1,1,F,Centralised,10.18,synthetic_omi2024
+Piacenza,Centro,970,83,3,3,1,1,1,1,1,0,A1,Centralised,11.69,synthetic_omi2024
+Piacenza,Est,433,53,2,6,1,0,0,0,0,0,D,Autonomous (gas),8.17,synthetic_omi2024
+Piacenza,Sud,335,42,2,2,0,1,0,0,0,1,F,District heating,7.98,synthetic_omi2024
+Piacenza,Est,502,85,3,1,0,0,0,0,0,1,G,Electric,5.91,synthetic_omi2024
+Piacenza,Sud,579,106,4,1,0,1,1,0,0,0,G,Electric,5.46,synthetic_omi2024
+Piacenza,Periferia,496,62,2,5,1,1,0,0,0,1,E,District heating,8.0,synthetic_omi2024
+Ferrara,Nord,396,42,2,3,1,0,0,1,1,0,D,Autonomous (gas),9.43,synthetic_omi2024
+Ferrara,Nord,544,56,2,7,0,1,1,0,1,1,A2,Electric,9.71,synthetic_omi2024
+Ferrara,Est,639,112,4,1,0,1,0,0,0,1,C,Heat pump,5.71,synthetic_omi2024
+Ferrara,Semicentro,427,63,3,2,1,1,0,1,0,0,C,Electric,6.78,synthetic_omi2024
+Ferrara,Centro,352,39,2,1,0,1,0,0,1,0,F,Heat pump,9.03,synthetic_omi2024
+Ferrara,Nord,546,95,3,6,1,0,0,1,0,1,E,Centralised,5.75,synthetic_omi2024
+Ferrara,Periferia,442,66,3,4,0,0,0,0,0,0,C,Centralised,6.7,synthetic_omi2024
+Ferrara,Sud,362,41,1,2,0,1,0,0,0,0,B,Electric,8.83,synthetic_omi2024
+Ferrara,Ovest,590,71,3,5,1,0,1,1,0,0,C,Autonomous (gas),8.31,synthetic_omi2024
+Ferrara,Est,853,108,4,3,1,1,1,1,0,0,A2,District heating,7.9,synthetic_omi2024
+Ferrara,Nord,316,41,1,0,1,0,0,1,0,1,D,Autonomous (gas),7.71,synthetic_omi2024
+Ferrara,Sud,482,85,3,2,1,0,0,0,0,0,D,Heat pump,5.67,synthetic_omi2024
+Ferrara,Sud,535,112,4,1,1,1,0,0,0,0,D,Centralised,4.78,synthetic_omi2024
+Ferrara,Ovest,361,63,3,0,1,1,0,0,0,0,B,District heating,5.73,synthetic_omi2024
+Ferrara,Ovest,508,59,3,4,1,0,0,1,0,1,A2,District heating,8.61,synthetic_omi2024
+Ferrara,Periferia,661,107,4,3,1,1,0,1,0,0,D,Heat pump,6.18,synthetic_omi2024
+Ferrara,Est,304,28,1,5,0,1,1,1,0,0,E,Autonomous (gas),10.86,synthetic_omi2024
+Ferrara,Semicentro,254,18,1,2,1,0,1,0,0,0,E,Heat pump,14.11,synthetic_omi2024
+Ferrara,Nord,311,18,1,3,1,1,1,0,0,0,C,Centralised,17.28,synthetic_omi2024
+Ferrara,Ovest,638,110,4,2,0,1,0,1,0,0,A1,Heat pump,5.8,synthetic_omi2024
+Ferrara,Semicentro,299,26,1,6,1,0,0,1,0,0,D,Autonomous (gas),11.5,synthetic_omi2024
+Ferrara,Est,581,89,3,1,1,0,0,1,0,0,F,Heat pump,6.53,synthetic_omi2024
+Ferrara,Centro,493,78,2,2,0,0,0,1,1,0,E,Heat pump,6.32,synthetic_omi2024
+Ferrara,Est,585,58,2,4,1,0,1,1,1,0,A2,Centralised,10.09,synthetic_omi2024
+Ferrara,Periferia,457,48,2,7,0,0,0,1,0,1,B,Electric,9.52,synthetic_omi2024
+Ferrara,Semicentro,303,26,1,1,1,1,0,0,0,1,D,District heating,11.65,synthetic_omi2024
+Ferrara,Sud,587,91,4,3,0,1,0,1,0,0,C,Heat pump,6.45,synthetic_omi2024
+Ferrara,Nord,407,55,3,4,1,1,0,0,0,0,C,Electric,7.4,synthetic_omi2024
+Ferrara,Semicentro,365,49,1,2,1,1,0,1,0,1,G,Autonomous (gas),7.45,synthetic_omi2024
+Ferrara,Est,461,78,3,1,0,1,0,0,0,1,C,District heating,5.91,synthetic_omi2024
+Ferrara,Nord,483,86,4,0,1,1,0,0,0,0,E,District heating,5.62,synthetic_omi2024
+Ferrara,Sud,379,31,1,2,0,0,1,0,0,1,C,Heat pump,12.23,synthetic_omi2024
+Ferrara,Sud,691,111,4,2,0,0,1,0,0,1,A4,Heat pump,6.23,synthetic_omi2024
+Ferrara,Periferia,608,88,3,1,0,1,1,0,0,0,D,District heating,6.91,synthetic_omi2024
+Ferrara,Nord,484,138,5,3,0,0,0,1,0,0,G,Centralised,3.51,synthetic_omi2024
+Ferrara,Sud,572,75,3,0,1,1,0,1,0,1,D,District heating,7.63,synthetic_omi2024
+Ferrara,Periferia,617,69,1,0,1,0,0,1,0,1,C,Electric,8.94,synthetic_omi2024
+Ferrara,Nord,398,72,2,3,1,0,0,1,0,0,G,Heat pump,5.53,synthetic_omi2024
+Ferrara,Nord,584,80,3,1,1,1,0,0,0,0,C,Heat pump,7.3,synthetic_omi2024
+Ferrara,Ovest,569,72,2,5,0,0,0,1,0,1,C,Electric,7.9,synthetic_omi2024
+Ferrara,Centro,623,72,3,2,1,1,1,1,1,0,F,Centralised,8.65,synthetic_omi2024
+Ferrara,Sud,461,41,1,2,1,1,0,1,0,0,C,Heat pump,11.24,synthetic_omi2024
+Ferrara,Ovest,385,65,2,5,1,1,0,0,0,0,F,Autonomous (gas),5.92,synthetic_omi2024
+Ferrara,Semicentro,513,80,2,4,1,0,0,1,0,0,F,Centralised,6.41,synthetic_omi2024
+Ferrara,Ovest,456,36,2,4,1,0,1,1,0,0,A4,Centralised,12.67,synthetic_omi2024
+Ferrara,Nord,497,78,2,4,0,1,0,0,0,0,D,Heat pump,6.37,synthetic_omi2024
+Ferrara,Est,592,72,2,5,1,0,0,1,0,1,F,Heat pump,8.22,synthetic_omi2024
+Ferrara,Semicentro,596,72,2,5,0,0,1,1,1,0,C,District heating,8.28,synthetic_omi2024
+Ferrara,Sud,335,41,1,5,0,0,0,1,0,0,C,Autonomous (gas),8.17,synthetic_omi2024
+Ferrara,Est,319,44,3,1,0,1,0,0,0,0,G,Electric,7.25,synthetic_omi2024
+Ferrara,Sud,261,18,1,1,1,1,0,0,1,1,D,Heat pump,14.5,synthetic_omi2024
+Ferrara,Nord,420,79,3,2,1,0,0,1,0,0,C,Centralised,5.32,synthetic_omi2024
+Ferrara,Est,538,85,2,3,1,0,1,1,0,0,F,Autonomous (gas),6.33,synthetic_omi2024
+Ferrara,Ovest,435,70,2,1,0,1,0,1,0,1,D,Autonomous (gas),6.21,synthetic_omi2024
+Ferrara,Semicentro,460,51,2,4,1,1,0,1,0,0,C,Electric,9.02,synthetic_omi2024
+Ferrara,Semicentro,440,60,2,1,1,0,0,0,0,0,A3,Autonomous (gas),7.33,synthetic_omi2024
+Ferrara,Centro,680,80,3,2,1,0,0,1,1,0,C,Electric,8.5,synthetic_omi2024
+Ferrara,Periferia,373,64,2,2,1,1,0,0,0,0,F,Heat pump,5.83,synthetic_omi2024
+Ferrara,Semicentro,609,70,3,6,1,0,1,0,1,0,E,Centralised,8.7,synthetic_omi2024
+Ferrara,Nord,235,42,2,0,0,1,0,0,0,0,F,Heat pump,5.6,synthetic_omi2024
+Ferrara,Semicentro,618,88,3,3,1,1,1,0,1,0,C,Centralised,7.02,synthetic_omi2024
+Ferrara,Semicentro,358,50,2,3,1,1,1,1,0,0,F,District heating,7.16,synthetic_omi2024
+Ferrara,Ovest,500,91,3,3,1,0,0,1,0,0,D,Autonomous (gas),5.49,synthetic_omi2024
+Ferrara,Nord,472,57,2,3,1,0,0,0,0,0,B,Autonomous (gas),8.28,synthetic_omi2024
+Ferrara,Centro,687,86,3,3,1,1,0,1,1,0,D,Heat pump,7.99,synthetic_omi2024
+Ferrara,Nord,594,98,4,1,1,0,0,1,0,0,A1,Electric,6.06,synthetic_omi2024
+Ferrara,Centro,485,52,1,1,1,0,0,0,1,0,B,District heating,9.33,synthetic_omi2024
+Ferrara,Nord,480,70,3,0,1,1,0,0,0,1,F,Autonomous (gas),6.86,synthetic_omi2024
+Ferrara,Nord,635,158,6,3,1,1,0,1,0,1,F,Autonomous (gas),4.02,synthetic_omi2024
+Ferrara,Sud,515,43,1,1,1,1,0,0,0,0,A3,District heating,11.98,synthetic_omi2024
+Ferrara,Periferia,430,52,2,1,1,1,0,0,0,0,C,Autonomous (gas),8.27,synthetic_omi2024
+Ferrara,Ovest,916,110,4,1,1,1,1,1,0,1,A2,Centralised,8.33,synthetic_omi2024
+Ferrara,Semicentro,456,50,2,6,1,1,1,0,0,0,D,Centralised,9.12,synthetic_omi2024
+Ferrara,Periferia,302,37,1,2,1,0,0,1,0,0,E,District heating,8.16,synthetic_omi2024
+Ferrara,Periferia,302,24,1,4,0,1,0,1,0,0,C,Autonomous (gas),12.58,synthetic_omi2024
+Ferrara,Ovest,466,43,1,4,1,0,0,1,0,0,A4,Heat pump,10.84,synthetic_omi2024
+Ferrara,Semicentro,427,58,2,1,1,1,1,0,0,0,G,Centralised,7.36,synthetic_omi2024
+Ferrara,Est,540,109,4,3,1,1,0,0,0,0,E,Electric,4.95,synthetic_omi2024
+Ferrara,Nord,678,101,3,3,1,1,0,0,0,0,E,Electric,6.71,synthetic_omi2024
+Ferrara,Est,610,80,3,1,1,0,1,0,0,1,G,Heat pump,7.62,synthetic_omi2024
+Ferrara,Est,341,59,2,2,0,0,0,0,0,1,G,Autonomous (gas),5.78,synthetic_omi2024
+Ferrara,Semicentro,232,18,1,5,0,0,0,0,0,0,B,Heat pump,12.89,synthetic_omi2024
+Ferrara,Semicentro,517,72,3,7,1,0,0,1,0,0,C,Electric,7.18,synthetic_omi2024
+Ferrara,Centro,361,32,1,0,0,0,0,1,1,1,A4,Centralised,11.28,synthetic_omi2024
+Ferrara,Est,500,120,5,1,0,0,0,1,0,0,E,Autonomous (gas),4.17,synthetic_omi2024
+Ferrara,Est,554,84,3,4,0,1,0,1,0,0,F,Autonomous (gas),6.6,synthetic_omi2024
+Ferrara,Nord,584,81,2,5,1,0,0,0,0,1,A2,Heat pump,7.21,synthetic_omi2024
+Ferrara,Centro,454,86,3,7,0,1,0,1,1,1,G,Centralised,5.28,synthetic_omi2024
+Ferrara,Periferia,462,53,2,4,1,0,1,1,0,0,C,Electric,8.72,synthetic_omi2024
+Ferrara,Est,597,112,5,2,0,1,0,1,0,0,B,Heat pump,5.33,synthetic_omi2024
+Ferrara,Centro,418,30,1,3,1,0,0,1,1,0,C,Centralised,13.93,synthetic_omi2024
+Ferrara,Est,257,18,1,1,1,0,0,0,0,0,G,District heating,14.28,synthetic_omi2024
+Ferrara,Centro,524,87,4,3,1,0,0,0,1,0,C,Centralised,6.02,synthetic_omi2024
+Ferrara,Ovest,614,138,4,0,0,0,0,1,0,0,A1,Autonomous (gas),4.45,synthetic_omi2024
+Ferrara,Est,528,68,3,2,1,0,1,1,0,0,A2,Electric,7.76,synthetic_omi2024
+Ferrara,Centro,660,159,6,1,1,0,0,1,1,0,E,Autonomous (gas),4.15,synthetic_omi2024
+Ferrara,Ovest,346,21,1,1,1,0,1,0,0,0,A1,Heat pump,16.48,synthetic_omi2024
+Ferrara,Periferia,551,85,3,1,0,0,1,1,0,1,F,Electric,6.48,synthetic_omi2024
+Ferrara,Centro,744,116,4,0,1,0,0,0,1,1,A1,District heating,6.41,synthetic_omi2024
+Ferrara,Est,618,57,1,6,1,0,1,1,0,0,D,Autonomous (gas),10.84,synthetic_omi2024
+Ferrara,Est,584,70,2,1,1,0,0,1,0,0,D,District heating,8.34,synthetic_omi2024
+Ferrara,Est,364,37,1,3,1,0,0,1,0,0,E,District heating,9.84,synthetic_omi2024
+Ferrara,Sud,446,37,2,6,1,0,0,1,0,0,D,Electric,12.05,synthetic_omi2024
+Ferrara,Est,675,87,3,0,1,1,0,0,0,1,A1,Electric,7.76,synthetic_omi2024
+Ferrara,Periferia,793,133,4,3,1,0,0,1,0,0,C,Electric,5.96,synthetic_omi2024
+Ferrara,Sud,248,24,1,4,0,1,0,1,0,0,F,District heating,10.33,synthetic_omi2024
+Ferrara,Sud,267,18,1,2,0,0,0,0,0,0,A1,Heat pump,14.83,synthetic_omi2024
+Ferrara,Ovest,651,81,3,0,1,0,1,1,0,0,B,Autonomous (gas),8.04,synthetic_omi2024
+Ferrara,Est,439,37,1,3,1,1,0,0,0,0,A2,Centralised,11.86,synthetic_omi2024
+Ferrara,Periferia,455,60,2,1,0,0,1,1,0,1,E,District heating,7.58,synthetic_omi2024
+Ravenna,Periferia,442,89,3,4,0,0,0,0,0,0,G,Electric,4.97,synthetic_omi2024
+Ravenna,Est,611,77,2,6,1,0,1,0,0,0,D,Centralised,7.94,synthetic_omi2024
+Ravenna,Centro,931,85,2,4,1,0,1,1,1,1,A4,District heating,10.95,synthetic_omi2024
+Ravenna,Est,617,96,4,3,1,0,0,0,0,0,B,Centralised,6.43,synthetic_omi2024
+Ravenna,Est,526,72,2,1,1,0,0,1,0,1,C,District heating,7.31,synthetic_omi2024
+Ravenna,Semicentro,772,130,5,0,1,0,1,0,0,1,D,Autonomous (gas),5.94,synthetic_omi2024
+Ravenna,Nord,192,22,1,6,0,1,0,1,0,0,G,Autonomous (gas),8.73,synthetic_omi2024
+Ravenna,Est,586,114,4,1,1,0,0,0,0,0,F,Electric,5.14,synthetic_omi2024
+Ravenna,Est,537,50,2,6,1,1,0,1,0,0,E,Centralised,10.74,synthetic_omi2024
+Ravenna,Nord,634,83,3,4,1,0,0,1,0,0,E,Electric,7.64,synthetic_omi2024
+Ravenna,Semicentro,298,43,2,3,0,1,0,0,0,0,D,Autonomous (gas),6.93,synthetic_omi2024
+Ravenna,Semicentro,735,136,5,7,1,0,1,1,0,1,C,District heating,5.4,synthetic_omi2024
+Ravenna,Sud,505,113,4,3,0,1,1,0,0,0,D,District heating,4.47,synthetic_omi2024
+Ravenna,Ovest,525,58,2,1,1,1,0,0,0,0,C,Centralised,9.05,synthetic_omi2024
+Ravenna,Centro,499,62,2,0,1,0,0,0,1,0,F,Centralised,8.05,synthetic_omi2024
+Ravenna,Nord,498,72,3,0,1,0,0,0,0,0,G,Autonomous (gas),6.92,synthetic_omi2024
+Ravenna,Semicentro,554,80,3,3,1,1,0,1,0,0,D,Centralised,6.92,synthetic_omi2024
+Ravenna,Semicentro,548,88,3,4,1,0,0,1,0,0,B,Heat pump,6.23,synthetic_omi2024
+Ravenna,Semicentro,752,96,3,3,1,1,0,1,0,0,B,Heat pump,7.83,synthetic_omi2024
+Ravenna,Sud,571,64,3,2,1,1,0,0,0,0,A2,Centralised,8.92,synthetic_omi2024
+Ravenna,Periferia,578,83,3,7,1,0,1,0,0,0,A3,Centralised,6.96,synthetic_omi2024
+Ravenna,Ovest,721,69,3,1,1,1,0,1,0,1,C,Autonomous (gas),10.45,synthetic_omi2024
+Ravenna,Centro,574,77,2,3,0,1,1,1,1,0,B,District heating,7.45,synthetic_omi2024
+Ravenna,Nord,763,95,3,4,1,1,0,1,0,1,D,Heat pump,8.03,synthetic_omi2024
+Ravenna,Semicentro,388,50,1,1,0,0,0,1,0,0,C,District heating,7.76,synthetic_omi2024
+Ravenna,Periferia,399,44,2,2,0,0,0,0,0,0,C,Electric,9.07,synthetic_omi2024
+Ravenna,Est,519,66,2,0,1,0,1,0,0,0,F,Centralised,7.86,synthetic_omi2024
+Ravenna,Semicentro,429,58,2,2,0,1,0,0,0,0,D,Autonomous (gas),7.4,synthetic_omi2024
+Ravenna,Ovest,395,60,2,3,0,0,0,1,0,1,D,Heat pump,6.58,synthetic_omi2024
+Ravenna,Periferia,512,68,3,2,1,1,1,1,0,0,D,Electric,7.53,synthetic_omi2024
+Ravenna,Nord,647,96,3,4,0,1,0,1,1,1,A1,Heat pump,6.74,synthetic_omi2024
+Ravenna,Nord,526,56,2,3,1,1,0,0,0,1,D,Centralised,9.39,synthetic_omi2024
+Ravenna,Ovest,619,100,3,3,1,1,0,1,0,0,B,Heat pump,6.19,synthetic_omi2024
+Ravenna,Centro,498,41,1,5,0,0,0,1,1,1,A2,Electric,12.15,synthetic_omi2024
+Ravenna,Est,602,77,3,1,1,1,0,0,0,0,D,Heat pump,7.82,synthetic_omi2024
+Ravenna,Nord,367,70,2,2,0,1,0,0,0,0,G,Electric,5.24,synthetic_omi2024
+Ravenna,Centro,834,58,2,5,1,1,1,1,1,1,B,Heat pump,14.38,synthetic_omi2024
+Ravenna,Est,620,83,3,3,1,0,0,1,0,0,A3,Centralised,7.47,synthetic_omi2024
+Ravenna,Sud,392,33,2,6,1,1,0,1,0,0,D,Electric,11.88,synthetic_omi2024
+Ravenna,Periferia,480,48,2,2,1,0,0,0,0,0,D,Heat pump,10.0,synthetic_omi2024
+Ravenna,Nord,635,54,1,6,1,1,1,0,0,0,C,Autonomous (gas),11.76,synthetic_omi2024
+Ravenna,Ovest,522,81,3,1,0,1,1,0,0,1,C,District heating,6.44,synthetic_omi2024
+Ravenna,Ovest,327,48,1,1,1,0,0,1,0,0,E,District heating,6.81,synthetic_omi2024
+Ravenna,Ovest,707,122,5,6,1,0,0,1,0,0,D,Centralised,5.8,synthetic_omi2024
+Ravenna,Ovest,582,100,3,1,0,0,0,1,0,1,B,Electric,5.82,synthetic_omi2024
+Ravenna,Ovest,557,55,1,3,1,0,0,1,0,1,A2,Electric,10.13,synthetic_omi2024
+Ravenna,Semicentro,322,38,2,5,0,1,0,1,0,0,A2,Heat pump,8.47,synthetic_omi2024
+Ravenna,Ovest,341,37,1,4,0,1,0,1,0,0,C,District heating,9.22,synthetic_omi2024
+Ravenna,Periferia,437,96,4,3,0,0,0,0,0,0,F,Electric,4.55,synthetic_omi2024
+Ravenna,Centro,729,105,4,3,0,0,0,1,1,0,C,Electric,6.94,synthetic_omi2024
+Ravenna,Periferia,345,31,1,2,0,1,0,1,0,0,D,Electric,11.13,synthetic_omi2024
+Ravenna,Periferia,576,89,3,0,1,1,1,1,0,0,E,Centralised,6.47,synthetic_omi2024
+Ravenna,Est,539,92,4,5,0,1,0,1,0,0,D,Centralised,5.86,synthetic_omi2024
+Ravenna,Semicentro,316,47,1,4,0,0,0,0,0,0,A1,Centralised,6.72,synthetic_omi2024
+Ravenna,Est,441,62,3,3,1,0,1,0,0,0,B,District heating,7.11,synthetic_omi2024
+Ravenna,Periferia,455,63,2,6,1,0,0,0,1,0,F,Heat pump,7.22,synthetic_omi2024
+Ravenna,Semicentro,537,75,2,6,0,1,0,1,0,1,A1,Heat pump,7.16,synthetic_omi2024
+Ravenna,Periferia,510,75,3,3,1,1,0,0,1,0,D,Heat pump,6.8,synthetic_omi2024
+Ravenna,Est,493,82,2,2,0,1,0,0,0,1,A2,Electric,6.01,synthetic_omi2024
+Ravenna,Sud,562,101,3,1,0,0,1,0,0,1,A1,District heating,5.56,synthetic_omi2024
+Ravenna,Semicentro,524,60,2,1,1,0,0,1,0,0,A1,Autonomous (gas),8.73,synthetic_omi2024
+Ravenna,Semicentro,604,81,2,4,0,1,1,1,0,1,A1,District heating,7.46,synthetic_omi2024
+Ravenna,Ovest,404,62,1,3,0,1,0,1,0,0,F,Centralised,6.52,synthetic_omi2024
+Ravenna,Semicentro,634,79,3,5,1,0,0,1,0,0,B,Heat pump,8.03,synthetic_omi2024
+Ravenna,Sud,335,27,1,2,1,1,1,0,0,0,C,District heating,12.41,synthetic_omi2024
+Ravenna,Ovest,423,72,3,0,1,0,0,0,0,1,C,Electric,5.88,synthetic_omi2024
+Ravenna,Nord,471,65,2,2,1,0,0,0,0,0,E,District heating,7.25,synthetic_omi2024
+Ravenna,Sud,520,111,3,4,1,0,0,0,0,0,C,Electric,4.68,synthetic_omi2024
+Ravenna,Semicentro,418,41,1,1,0,1,0,0,0,1,D,Autonomous (gas),10.2,synthetic_omi2024
+Ravenna,Periferia,524,89,4,7,0,0,0,1,1,0,D,Heat pump,5.89,synthetic_omi2024
+Ravenna,Est,471,85,3,1,0,1,0,1,0,1,C,District heating,5.54,synthetic_omi2024
+Ravenna,Nord,622,113,4,6,0,1,1,0,0,1,C,District heating,5.5,synthetic_omi2024
+Ravenna,Centro,693,105,3,1,1,1,0,0,1,1,E,District heating,6.6,synthetic_omi2024
+Ravenna,Ovest,282,18,1,1,0,1,1,1,0,0,E,District heating,15.67,synthetic_omi2024
+Ravenna,Centro,417,72,3,0,0,0,0,1,1,0,C,Electric,5.79,synthetic_omi2024
+Ravenna,Semicentro,594,90,3,0,1,0,0,0,0,1,G,Electric,6.6,synthetic_omi2024
+Ravenna,Est,248,20,1,2,1,0,0,0,0,0,D,Centralised,12.4,synthetic_omi2024
+Ravenna,Sud,412,72,2,3,0,0,0,0,0,0,D,Autonomous (gas),5.72,synthetic_omi2024
+Ravenna,Sud,368,64,3,1,1,0,0,1,0,0,G,Autonomous (gas),5.75,synthetic_omi2024
+Ravenna,Est,552,92,3,2,0,0,1,0,0,0,D,Electric,6.0,synthetic_omi2024
+Ravenna,Periferia,543,55,1,1,1,1,0,0,1,1,E,Electric,9.87,synthetic_omi2024
+Ravenna,Sud,543,67,2,2,0,0,0,0,1,0,D,Heat pump,8.1,synthetic_omi2024
+Ravenna,Est,412,49,1,1,1,0,0,0,0,0,A2,Centralised,8.41,synthetic_omi2024
+Ravenna,Periferia,442,61,2,5,0,1,0,0,0,1,C,Centralised,7.25,synthetic_omi2024
+Ravenna,Ovest,422,78,3,1,1,0,0,1,0,1,G,Heat pump,5.41,synthetic_omi2024
+Ravenna,Est,489,55,2,3,1,0,1,1,0,1,D,Heat pump,8.89,synthetic_omi2024
+Ravenna,Est,562,78,2,3,1,0,0,0,0,0,A1,Electric,7.21,synthetic_omi2024
+Ravenna,Periferia,388,41,2,2,1,1,0,0,0,1,E,Centralised,9.46,synthetic_omi2024
+Ravenna,Ovest,480,43,1,6,1,1,0,1,0,0,D,Centralised,11.16,synthetic_omi2024
+Ravenna,Sud,603,50,1,5,1,1,0,1,1,0,C,District heating,12.06,synthetic_omi2024
+Ravenna,Semicentro,520,61,2,3,0,1,0,1,0,1,A1,Electric,8.52,synthetic_omi2024
+Ravenna,Centro,430,56,2,2,0,0,0,1,1,0,D,Heat pump,7.68,synthetic_omi2024
+Ravenna,Semicentro,593,57,2,3,1,0,1,1,0,1,B,Electric,10.4,synthetic_omi2024
+Ravenna,Nord,566,70,2,7,0,1,0,1,0,0,C,District heating,8.09,synthetic_omi2024
+Ravenna,Sud,440,51,2,5,1,0,0,1,0,0,C,Electric,8.63,synthetic_omi2024
+Ravenna,Sud,774,124,5,0,1,1,1,0,1,1,A1,District heating,6.24,synthetic_omi2024
+Ravenna,Est,296,18,1,4,0,0,0,1,0,0,A4,Heat pump,16.44,synthetic_omi2024
+Ravenna,Periferia,410,34,1,2,1,1,0,0,0,0,B,Heat pump,12.06,synthetic_omi2024
+Ravenna,Nord,636,64,2,6,1,1,0,1,0,0,A2,Heat pump,9.94,synthetic_omi2024
+Ravenna,Semicentro,360,76,3,0,1,1,0,0,0,0,G,Heat pump,4.74,synthetic_omi2024
+Ravenna,Nord,577,83,3,2,1,1,0,0,1,0,C,Centralised,6.95,synthetic_omi2024
+Ravenna,Est,390,52,2,1,0,0,1,1,0,0,A1,Centralised,7.5,synthetic_omi2024
+Ravenna,Semicentro,698,99,4,1,1,0,1,0,0,1,A2,Electric,7.05,synthetic_omi2024
+Ravenna,Nord,380,50,2,7,0,0,0,0,0,0,F,Centralised,7.6,synthetic_omi2024
+Ravenna,Semicentro,395,65,3,0,0,0,0,0,0,0,E,Autonomous (gas),6.08,synthetic_omi2024
+Ravenna,Nord,576,60,2,3,1,1,1,1,0,0,E,District heating,9.6,synthetic_omi2024
+Ravenna,Nord,676,101,4,1,0,1,1,0,0,0,D,Autonomous (gas),6.69,synthetic_omi2024
+Ravenna,Est,519,82,3,3,1,1,0,1,0,0,G,Centralised,6.33,synthetic_omi2024
+Ravenna,Periferia,461,65,3,4,1,1,0,1,0,0,D,Centralised,7.09,synthetic_omi2024
+Ravenna,Periferia,465,32,1,6,1,1,1,1,0,0,C,Centralised,14.53,synthetic_omi2024
+Ravenna,Nord,365,42,1,5,0,1,0,1,0,0,C,Electric,8.69,synthetic_omi2024
+Ravenna,Est,585,87,4,1,0,1,0,0,0,0,B,District heating,6.72,synthetic_omi2024
+Ravenna,Sud,351,69,2,1,0,1,0,0,0,0,E,Autonomous (gas),5.09,synthetic_omi2024
+Ravenna,Est,259,19,1,3,1,1,0,1,0,0,D,District heating,13.63,synthetic_omi2024
+Ravenna,Ovest,749,119,5,3,1,0,1,0,0,0,F,Autonomous (gas),6.29,synthetic_omi2024
+Ravenna,Nord,318,51,2,3,1,0,1,1,0,1,D,Autonomous (gas),6.24,synthetic_omi2024
+Ravenna,Est,476,100,4,2,1,0,0,0,0,1,E,Electric,4.76,synthetic_omi2024
+Ravenna,Sud,394,79,3,5,1,0,0,0,0,0,D,District heating,4.99,synthetic_omi2024
+Ravenna,Sud,530,80,3,0,1,0,1,1,0,0,D,Electric,6.62,synthetic_omi2024
+Ravenna,Nord,445,81,3,0,0,1,0,0,0,0,C,Centralised,5.49,synthetic_omi2024
