@@ -1,58 +1,27 @@
-# 🏠 FairRent — Emilia-Romagna
+# FairRent — Emilia-Romagna
 
-> Know the fair price before you sign.
+Predicts a fair market rent for apartments in Emilia-Romagna (focus on Parma) so students and newcomers can tell whether a listing is overpriced before signing. Streamlit app with an XGBoost model behind it.
 
-A data-science tool that predicts the **fair market rent** for apartments in Emilia-Romagna, Italy — with prime focus on **Parma**. Input your apartment's details and instantly see what you *should* be paying, whether you're being overcharged, and how your neighbourhood compares.
+I started this while apartment hunting in Parma myself. Listings vary wildly for similar flats and it's hard to know what's normal if you're new to Italy.
 
-Built by **Simran Vishnoi** | University of Parma | Data Science for Management
+## What it does
 
----
+- Enter size, zone, floor, energy class and amenities, get a predicted fair rent
+- Compare a landlord's asking price against the prediction
+- Neighbourhood comparison for Parma and price-per-m2 across Emilia-Romagna cities
+- Shows which features push the predicted price up or down
 
-## Features
+## Data
 
-- 🔍 **Fair rent prediction** based on size, location, amenities, energy class
-- ⚠️ **Overpriced detector** — compare a landlord's quote vs market price
-- 📍 **Parma neighbourhood heatmap** — see which areas are premium vs budget
-- 🏙️ **City comparison** — price per m² across all Emilia-Romagna cities
-- 💡 **Price driver breakdown** — exactly what's pushing rent up or down
+Training data is currently synthetic, generated in `scraper/generate_synthetic_data.py` using published market parameters from Agenzia delle Entrate OMI data and Idealista/Immobiliare market reports (2023-2024). A Playwright scraper for real Immobiliare.it listings is in `scraper/` and is the next step, so treat current predictions as indicative, not exact.
 
----
-
-## Project Phases
-
-| Phase | Status | Description |
-|-------|--------|-------------|
-| **1 — UI** | ✅ Done | Streamlit app, formula-based model |
-| **2 — Data** | 🔜 Next | Scrape Immobiliare.it listings |
-| **3 — ML** | 🔜 Next | Train Random Forest + XGBoost model |
-| **4 — Deploy** | 🔜 Next | Streamlit Cloud deployment |
-
----
-
-## Run Locally
+## Run it
 
 ```bash
-git clone https://github.com/Simran-2400/FairRent-EmiliaRomagna.git
-cd FairRent-EmiliaRomagna
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
----
+## Author
 
-## Tech Stack
-
-- **Frontend**: Streamlit, Plotly
-- **ML (Phase 2)**: scikit-learn, XGBoost
-- **Scraping (Phase 2)**: BeautifulSoup, Requests
-- **Data**: Immobiliare.it (Emilia-Romagna listings)
-
----
-
-## Cities Covered
-
-Parma · Bologna · Modena · Reggio Emilia · Piacenza · Ferrara · Ravenna
-
----
-
-*Data Science for Management · University of Parma*
+Simran Vishnoi — MSc Data Science for Management, University of Parma

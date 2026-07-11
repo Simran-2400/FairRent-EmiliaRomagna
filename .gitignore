@@ -1,4 +1,6 @@
 __pycache__/
 *.pyc
 .DS_Store
+*.pkl
 data/debug_page.html
+.venv/
